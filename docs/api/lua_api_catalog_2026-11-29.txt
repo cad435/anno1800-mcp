@@ -1,0 +1,4123 @@
+CAICheatHandlerTextSource*
+    OverwriteNextConstructionRequest()
+    ResetBuildUntilFilter()
+    ResetFakeNoSpaceFilter()
+    ResetQuickBuildFilter()
+    ResetSkins()
+    SetBuildUntil()
+    SetBuildUntilFilter()
+    SetDebugCommand()
+    SetDebugParticipant()
+    SetFakeNoSpace()
+    SetFakeNoSpaceFilter()
+    SetQuickBuildFilter()
+    SetSkinGuid()
+    ToggleIslandRole()
+CAIConstructionManagerTextSource*
+    Cheats : property<CAICheatHandler>
+    GetCheats()
+CAIGlobalCheatHandlerTextSource*
+    SetDebugBuildMode()
+    ToggleBenchmarkMode()
+    ToggleDebugOption()
+    ToggleStatisticsFlag()
+    ToggleStatisticsGraph()
+    ToggleStatisticsLocal()
+    ToggleStatisticsMarker()
+CAIMetaShipHandlerTextSource*
+    FulfillRequest()
+    ReleaseShip()
+    SkipRequest()
+    ToggleShipLog()
+CAIUnitManagerTextSource*
+    SetDebugAddShipGUID()
+    SetDebugCommand()
+    SetDebugParticipant()
+    ToggleDebugOption()
+CAccountManagerTextSource*
+CAccountSettingsTextSource*
+    GetTutorialEnabled()
+    SetAutoSaveInterval()
+    TutorialEnabled : property<bool>
+CAchievementAssetTextSource*
+    GetGuid()
+    GetIcon()
+    GetText()
+    GetTitle()
+    Guid : property<int>
+    Icon : property<rdsdk::CRDStringW>
+    Text : property<rdsdk::CRDStringW>
+    Title : property<rdsdk::CRDStringW>
+CAchievementManagerTextSource*
+    GetPoints()
+    Points : property<int>
+    SetUnlockAll()
+    SetUnlockByCategory()
+CActiveTradeManagerTextSource*
+    GetTradeOffer()
+    TradeOffer : property<CActiveTradeOffer>
+CActiveTradeOfferTextSource*
+    GetGetBuyPriceForSingleGood()
+    GetGetSellPriceForSingleGood()
+    GetIsActiveTradeActive()
+    GetKontorTrader()
+    GetTraderPassiveTrade()
+    IsActiveTradeActive : property<bool>
+    KontorTrader : property<CPropertyTrader>
+    TraderPassiveTrade : property<CPassiveTradeController>
+CAnimalManagerTextSource*
+    SetDebugCommand()
+    ToggleDebugOption()
+CAreaAttractivityManagerTextSource*
+    Attractivity : property<int>
+    CityStatus : property<int>
+    CityStatusMissingAttractivity : property<int>
+    CultureStatusFluff : property<rdsdk::CRDStringW>
+    GetAttractivenessForCityLevel()
+    GetAttractivity()
+    GetAttractivityType()
+    GetCityStatus()
+    GetCityStatusMissingAttractivity()
+    GetCultureStatusFluff()
+    GetNextCityStatusAttractivity()
+    NextCityStatusAttractivity : property<int>
+    SetCheatChangeAttractivityNet()
+CAreaEcoSystemManagerTextSource*
+    AirQuality : property<float>
+    AirQualityDelta : property<float>
+    GetAirQuality()
+    GetAirQualityDelta()
+    GetIllnessChance()
+    GetIslandHealth()
+    GetQuality()
+    GetQualityDelta()
+    GetQualityMaximum()
+    GetSoilQuality()
+    GetSoilQualityDelta()
+    GetWaterQuality()
+    GetWaterQualityDelta()
+    IllnessChance : property<float>
+    IslandHealth : property<float>
+    QualityMaximum : property<float>
+    SetFeaturePaused()
+    SetQuality()
+    SetQualityPaused()
+    SoilQuality : property<float>
+    SoilQualityDelta : property<float>
+    WaterQuality : property<float>
+    WaterQualityDelta : property<float>
+CAreaEconomyTextSource*
+    AddAmount()
+    Attractivity : property<int>
+    CityStatus : property<int>
+    CityStatusMissingAttractivity : property<int>
+    ClearIslandStorage()
+    CultureStatusFluff : property<rdsdk::CRDStringW>
+    GetAttractivity()
+    GetAttractivityType()
+    GetAvailableAmount()
+    GetAvailableTransporterCount()
+    GetCityStatus()
+    GetCityStatusMissingAttractivity()
+    GetCultureStatusFluff()
+    GetCurrentTransporterCount()
+    GetDelta()
+    GetDeltaSaturation()
+    GetDeltaSaturationUncapped()
+    GetEconomyModifier()
+    GetFreeSpace()
+    GetIsDistributionPaused()
+    GetMaxTransporterCount()
+    GetNeedLocked()
+    GetNeedUnlockPopulation()
+    GetNextCityStatusAttractivity()
+    GetPopulationCount()
+    GetRegisteredDeltaConsumption()
+    GetRegisteredDeltaProduction()
+    GetResearch()
+    GetReservedStorageAmount()
+    GetSatisfaction()
+    GetStorageAmount()
+    GetStorageCapacity()
+    GetStorageTrend()
+    NextCityStatusAttractivity : property<int>
+    PopulationCount : property<int>
+    Research : property<int>
+    SetCheatAddDelta()
+    SetCheatChangeWorkforceNet()
+    SetCheatItem()
+    SetEconomyModifier()
+    SetSelectStorageGoodDebug()
+CAreaFestivalManagerTextSource*
+    BonusAttractiveness : property<int>
+    GetBonusAttractiveness()
+    GetIsActive()
+    GetProtectsFromIncidents()
+    GetRemainingDurationEstimation()
+    IsActive : property<bool>
+    ProtectsFromIncidents : property<bool>
+    RemainingDurationEstimation : property<rdtime>
+    SetIncreasePool()
+    SetStopFestival()
+    SetTriggerFestival()
+CAreaFetchManagerTextSource*
+CAreaHappinessManagerTextSource*
+    AttractivenessHappiness : property<float>
+    AverageHappiness : property<float>
+    CurrentlyRequiredAttractivenessForNeutralAttractivenessHappiness : property<int>
+    GetAttractivenessHappiness()
+    GetAverageHappiness()
+    GetAverageHappinessByPopulation()
+    GetCurrentlyRequiredAttractivenessForNeutralAttractivenessHappiness()
+    GetGlobalNewspaperHappiness()
+    GetHappinessImpact()
+    GetPollutionHappiness()
+    GetPopulationNewspaperHappiness()
+    GetStressedWorkforce()
+    GetTotalNewspaperHappiness()
+    GetWarfareHappiness()
+    GetWarfareHappinessThreshold()
+    GetWorkingConditionsHappiness()
+    GlobalNewspaperHappiness : property<float>
+    PollutionHappiness : property<float>
+    WarfareHappiness : property<float>
+    WarfareHappinessThreshold : property<float>
+CAreaLoaderTextSource*
+    AreaFromContext : property<CConstructionArea>
+    Current : property<CConstructionArea>
+    CurrentSelectedArea : property<CConstructionArea>
+    GetArea()
+    GetAreaFromContext()
+    GetAreaFromID()
+    GetCurrent()
+    GetCurrentSelectedArea()
+    GetIsCurrentAreaValidIsland()
+    IsCurrentAreaValidIsland : property<bool>
+CAreaManagerTextSource*
+    AreaFestival : property<CAreaFestivalManager>
+    AreaMoney : property<CAreaMoneyManager>
+    AreaObjects : property<CAreaObjectManager>
+    AreaPopulation : property<CAreaPopulationManager>
+    AreaVisitors : property<CAreaVisitors>
+    Attractivity : property<CAreaAttractivityManager>
+    EcoSystem : property<CAreaEcoSystemManager>
+    GetAreaFestival()
+    GetAreaMoney()
+    GetAreaObjects()
+    GetAreaPopulation()
+    GetAreaVisitors()
+    GetAttractivity()
+    GetEcoSystem()
+    GetHappiness()
+    GetNeedUnlock()
+    GetRailway()
+    Happiness : property<CAreaHappinessManager>
+    NeedUnlock : property<CAreaNeedUnlockManager>
+    Railway : property<CAreaRailwayManager>
+CAreaMoneyManagerTextSource*
+    GetTotalMoneyIncome()
+    GetVisitorIncome()
+    TotalMoneyIncome : property<int>
+    VisitorIncome : property<int>
+CAreaNeedUnlockManagerTextSource*
+    GetAdditionalNeedUnlockAmount()
+    GetAdditionalNeedUnlockPopulation()
+    GetHasAdditionalNeedUnlock()
+    GetNeedLocked()
+    GetNeedUnlockPopulation()
+CAreaObjectManagerTextSource*
+    GetObjectLists()
+    ObjectLists : property<CFilteredObjectLists>
+    SaveBuildingCountSnapshot()
+CAreaPopulationManagerTextSource*
+    GetHighestPopulationLevel()
+    GetNeedAreaPopulationFulfilled()
+    GetPopulationCount()
+    GetSatisfaction()
+    GetSatisfaction_ExcludeBonusNeeds()
+    GetSatisfaction_IncludeBonusNeeds()
+    HighestPopulationLevel : property<CPopulationAsset>
+    PopulationCount : property<int>
+    SetFillAllResidencesOnIsland()
+CAreaProductDeltaManagerTextSource*
+    GetDelta()
+    GetDeltaSaturation()
+    GetDeltaSaturationUncapped()
+    GetRegisteredDeltaConsumption()
+    GetRegisteredDeltaProduction()
+    SetCheatAddDelta()
+CAreaRailwayManagerTextSource*
+    SetRandomSkin()
+    SetToggleDebugVisualization()
+CAreaResidenceConsumptionManagerTextSource*
+    GetIsDistributionPaused()
+CAreaVisitorsTextSource*
+    AcceptSpecialistNet()
+    CurrentVisitors : property<float>
+    DenySpecialistNet()
+    EndInterval()
+    GetCurrentVisitors()
+    GetHasSpecialist()
+    GetHasVisitorPier()
+    GetMaxVisitors()
+    GetNextIntervalVisitorDelta()
+    GetRemainingIntervalTime()
+    GetSpecialistSpawnProbability()
+    GetVisitorIncome()
+    GetVisitorPierUnlocked()
+    HasSpecialist : property<bool>
+    HasVisitorPier : property<bool>
+    MaxVisitors : property<float>
+    NextIntervalVisitorDelta : property<int>
+    RemainingIntervalTime : property<rdtime>
+    SpawnSpecialist()
+    SpecialistSpawnProbability : property<float>
+    VisitorIncome : property<float>
+    VisitorPierUnlocked : property<bool>
+CAssetTextSource*
+    GetGuid()
+    GetIcon()
+    GetText()
+    Guid : property<int>
+    Icon : property<rdsdk::CRDStringW>
+    Text : property<rdsdk::CRDStringW>
+CBlueprintManagerTextSource*
+    GetUpgradeCanBeBuiltPicked()
+    GetUpgradeCanBeBuiltSelected()
+    GetUpgradeCostPicked()
+    GetUpgradeCostPickedMainBuildingOnly()
+    GetUpgradeCostSelected()
+    GetUpgradeCostSelectedMainBuildingOnly()
+    UpgradeCanBeBuiltPicked : property<bool>
+    UpgradeCanBeBuiltSelected : property<bool>
+    UpgradeCostPicked : property<CBuildCost>
+    UpgradeCostPickedMainBuildingOnly : property<CBuildCost>
+    UpgradeCostSelected : property<CBuildCost>
+    UpgradeCostSelectedMainBuildingOnly : property<CBuildCost>
+CBuildCostEntryTextSource*
+    Amount : property<int>
+    AvailableAmount : property<int>
+    GetAmount()
+    GetAvailableAmount()
+    GetIcon()
+    GetIsAffordable()
+    GetName()
+    GetProductGUID()
+    Icon : property<rdsdk::CRDStringW>
+    IsAffordable : property<bool>
+    Name : property<rdsdk::CRDStringW>
+    ProductGUID : property<int>
+CBuildCostTextSource*
+    Empty : property<bool>
+    GetEmpty()
+    GetHasInfluenceChanges()
+    GetInfluenceCost()
+    GetInfluencePayable()
+    GetInfluencePayback()
+    GetInfluenceUsageCost()
+    GetIsPayable()
+    GetMoneyCost()
+    HasInfluenceChanges : property<bool>
+    InfluenceCost : property<int>
+    InfluencePayable : property<bool>
+    InfluencePayback : property<int>
+    InfluenceUsageCost : property<int>
+    IsPayable : property<bool>
+    MoneyCost : property<int>
+CBuildModeGridDrawerTextSource*
+    ArePipesAboveCapacity : property<bool>
+    CurrentlyConnectedPipes : property<int>
+    GetArePipesAboveCapacity()
+    GetCurrentlyConnectedPipes()
+    GetIsPipeConnected()
+    GetMaxConnectedPipes()
+    IsPipeConnected : property<bool>
+    MaxConnectedPipes : property<int>
+CBuildModeManagerTextSource*
+    BuildMode : property<CBuildModeObject>
+    Costs : property<CBuildCost>
+    CurrentBuildMode : property<int>
+    GetBuildMode()
+    GetCosts()
+    GetCurrentBuildMode()
+    GetGridDrawer()
+    GetHasPipetteBuildings()
+    GetIsDefaultMode()
+    GetIsMoveMode()
+    GetIsRailwayMode()
+    GetIsStreetMode()
+    GetIsTreeMode()
+    GetPipetteBuildingsCount()
+    GridDrawer : property<CBuildModeGridDrawer>
+    HasPipetteBuildings : property<bool>
+    IsDefaultMode : property<bool>
+    IsMoveMode : property<bool>
+    IsRailwayMode : property<bool>
+    IsStreetMode : property<bool>
+    IsTreeMode : property<bool>
+    PipetteBuildingsCount : property<int>
+CBuildModeObjectTextSource*
+    GetHasNeededFertility()
+    GetIsAreaBlocked()
+    GetIsInBlueprintMode()
+    GetIsIrrigationMissing()
+    GetIsMainModule()
+    GetIsModuleLimitReached()
+    GetIsMove()
+    GetIsNotAdjacent()
+    GetIsOverlappingSameGUIDRadius()
+    GetIsSnapped()
+    GetIsTerrainTypeValid()
+    GetObject()
+    HasNeededFertility : property<bool>
+    IsAreaBlocked : property<bool>
+    IsInBlueprintMode : property<bool>
+    IsIrrigationMissing : property<bool>
+    IsMainModule : property<bool>
+    IsModuleLimitReached : property<bool>
+    IsMove : property<bool>
+    IsNotAdjacent : property<bool>
+    IsOverlappingSameGUIDRadius : property<bool>
+    IsSnapped : property<bool>
+    IsTerrainTypeValid : property<bool>
+    Object : property<CGameObject>
+CCameraSequenceManagerTextSource*
+    SetStartCameraSequence()
+CCheatManagerTextSource*
+    AICheats : property<CAIGlobalCheatHandler>
+    GetAICheats()
+    GetGlobalCheats()
+    GlobalCheats : property<CGlobalCheats>
+    SetIncreaseCheatCount()
+    SetSetCheatCategory()
+    SetTriggerCheat()
+    SetTriggerCheatByName()
+    SetTriggerCheatByNameWithArgs()
+    SetTriggerCheatWithArgs()
+    ToggleInGameDebugCheatPage()
+CConditionBusActivationNeedSaturationTextSource*
+    Amount : property<StatsValue>
+    ConditionKey : property<rdsdk::CRDString>
+    CurrentAmount : property<StatsValue>
+    GetAmount()
+    GetConditionKey()
+    GetCurrentAmount()
+    GetIsResolved()
+    GetIsResolvedSelf()
+    IsResolved : property<bool>
+    IsResolvedSelf : property<bool>
+    SetSatisfyRecursiveNet()
+CConditionCameraMovementTextSource*
+    AchievedPercentage : property<StatsValue>
+    ConditionKey : property<rdsdk::CRDString>
+    GetAchievedPercentage()
+    GetConditionKey()
+    GetIsResolved()
+    GetIsResolvedSelf()
+    IsResolved : property<bool>
+    IsResolvedSelf : property<bool>
+    SetSatisfyRecursiveNet()
+CConditionDecisionOptionTextSource*
+    ConditionKey : property<rdsdk::CRDString>
+    GetConditionKey()
+    GetIsResolved()
+    GetIsResolvedSelf()
+    IsResolved : property<bool>
+    IsResolvedSelf : property<bool>
+    SetSatisfyRecursiveNet()
+CConditionDecisionTextSource*
+    ConditionKey : property<rdsdk::CRDString>
+    GetConditionKey()
+    GetIsResolved()
+    GetIsResolvedSelf()
+    IsResolved : property<bool>
+    IsResolvedSelf : property<bool>
+    SetSatisfyRecursiveNet()
+    SetTakeDecision()
+CConditionFactoryProductivityTextSource*
+    Amount : property<StatsValue>
+    ConditionKey : property<rdsdk::CRDString>
+    Context : property<int>
+    CurrentAmount : property<StatsValue>
+    GetAmount()
+    GetConditionKey()
+    GetContext()
+    GetCurrentAmount()
+    GetIsResolved()
+    GetIsResolvedSelf()
+    IsResolved : property<bool>
+    IsResolvedSelf : property<bool>
+    SetSatisfyRecursiveNet()
+CConditionGoodsInRangeBaseTextSource*
+    ConditionKey : property<rdsdk::CRDString>
+    GetConditionKey()
+    GetIsResolved()
+    GetIsResolvedSelf()
+    IsResolved : property<bool>
+    IsResolvedSelf : property<bool>
+    SetIDontHaveAPurposeAndAmOnlyNeededForTextSourceInheritance()
+    SetSatisfyRecursiveNet()
+CConditionGoodsInRangeTextSource*
+    ConditionKey : property<rdsdk::CRDString>
+    Context : property<int>
+    CurrentDeliveryObject : property<int>
+    ExecutionObject : property<int>
+    GetAmount()
+    GetConditionKey()
+    GetContext()
+    GetCurrentDeliveryObject()
+    GetDeliveryObject()
+    GetExecutionObject()
+    GetIsResolved()
+    GetIsResolvedSelf()
+    IsResolved : property<bool>
+    IsResolvedSelf : property<bool>
+    SetIDontHaveAPurposeAndAmOnlyNeededForTextSourceInheritance()
+    SetSatisfyRecursiveNet()
+CConditionInStorageTextSource*
+    Amount : property<int>
+    ConditionKey : property<rdsdk::CRDString>
+    Context : property<int>
+    CurrentAmount : property<int>
+    GetAmount()
+    GetConditionKey()
+    GetContext()
+    GetCurrentAmount()
+    GetIsResolved()
+    GetIsResolvedSelf()
+    IsResolved : property<bool>
+    IsResolvedSelf : property<bool>
+    SetSatisfyRecursiveNet()
+CConditionIslandsWithFertilityTextSource*
+    Amount : property<StatsValue>
+    ConditionKey : property<rdsdk::CRDString>
+    Context : property<int>
+    CurrentAmount : property<StatsValue>
+    GetAmount()
+    GetConditionKey()
+    GetContext()
+    GetCurrentAmount()
+    GetIsResolved()
+    GetIsResolvedSelf()
+    IsResolved : property<bool>
+    IsResolvedSelf : property<bool>
+    SetSatisfyRecursiveNet()
+CConditionItemActionCompletedTextSource*
+    ConditionKey : property<rdsdk::CRDString>
+    Context : property<rdsdk::CRDStringW>
+    GetConditionKey()
+    GetContext()
+    GetIsResolved()
+    GetIsResolvedSelf()
+    IsResolved : property<bool>
+    IsResolvedSelf : property<bool>
+    SetSatisfyRecursiveNet()
+CConditionItemUsedTextSource*
+    Amount : property<int>
+    ConditionKey : property<rdsdk::CRDString>
+    Context : property<rdsdk::CRDStringW>
+    CurrentAmount : property<int>
+    GetAmount()
+    GetConditionKey()
+    GetContext()
+    GetCurrentAmount()
+    GetIsResolved()
+    GetIsResolvedSelf()
+    IsResolved : property<bool>
+    IsResolvedSelf : property<bool>
+    SetSatisfyRecursiveNet()
+CConditionManagerTextSource*
+    GetConditionContext()
+    GetConditionQuestArea()
+    GetCurrentConditionAmount()
+    GetDesiredConditionAmount()
+    RegisterTriggerForCurrentParticipant()
+CConditionModuleBuildingEfficiencyTextSource*
+    ConditionKey : property<rdsdk::CRDString>
+    Context : property<rdsdk::CRDStringW>
+    CurrentModules : property<int>
+    GetConditionKey()
+    GetContext()
+    GetCurrentModules()
+    GetIsResolved()
+    GetIsResolvedSelf()
+    GetMaxModules()
+    IsResolved : property<bool>
+    IsResolvedSelf : property<bool>
+    MaxModules : property<int>
+    SetSatisfyRecursiveNet()
+CConditionMoveVehicleTextSource*
+    ConditionKey : property<rdsdk::CRDString>
+    GetConditionKey()
+    GetIsResolved()
+    GetIsResolvedSelf()
+    GetTargetShip()
+    IsResolved : property<bool>
+    IsResolvedSelf : property<bool>
+    SetSatisfyRecursiveNet()
+    TargetShip : property<int>
+CConditionObjectSelectedTextSource*
+    ConditionKey : property<rdsdk::CRDString>
+    GetConditionKey()
+    GetIsResolved()
+    GetIsResolvedSelf()
+    GetObject()
+    IsResolved : property<bool>
+    IsResolvedSelf : property<bool>
+    Object : property<int>
+    SetSatisfyRecursiveNet()
+CConditionPhotographObjectTextSource*
+    ConditionKey : property<rdsdk::CRDString>
+    Context : property<int>
+    GetConditionKey()
+    GetContext()
+    GetIsResolved()
+    GetIsResolvedSelf()
+    IsResolved : property<bool>
+    IsResolvedSelf : property<bool>
+    SetSatisfyRecursiveNet()
+CConditionPlayerCounterTextSource*
+    Amount : property<StatsValue>
+    ConditionKey : property<rdsdk::CRDString>
+    Context : property<int>
+    CurrentAmount : property<StatsValue>
+    GetAmount()
+    GetConditionKey()
+    GetContext()
+    GetCurrentAmount()
+    GetIsResolved()
+    GetIsResolvedSelf()
+    IsResolved : property<bool>
+    IsResolvedSelf : property<bool>
+    SetSatisfyRecursiveNet()
+CConditionQuestBringVehicleToObjectTextSource*
+    ConditionKey : property<rdsdk::CRDString>
+    GetConditionKey()
+    GetIsResolved()
+    GetIsResolvedSelf()
+    IsResolved : property<bool>
+    IsResolvedSelf : property<bool>
+    SetReceiveItemsNet()
+    SetSatisfyRecursiveNet()
+CConditionQuestDeliveryTextSource*
+    ConditionKey : property<rdsdk::CRDString>
+    GetConditionKey()
+    GetIsResolved()
+    GetIsResolvedSelf()
+    IsResolved : property<bool>
+    IsResolvedSelf : property<bool>
+    SetSatisfyRecursiveNet()
+CConditionQuestDestroyTextSource*
+    Amount : property<int>
+    ConditionKey : property<rdsdk::CRDString>
+    CurrentAmount : property<int>
+    GetAmount()
+    GetConditionKey()
+    GetCurrentAmount()
+    GetIsResolved()
+    GetIsResolvedSelf()
+    IsResolved : property<bool>
+    IsResolvedSelf : property<bool>
+    SetSatisfyRecursiveNet()
+CConditionQuestEscortTextSource*
+    ConditionKey : property<rdsdk::CRDString>
+    Context : property<rdsdk::CRDStringW>
+    CurrentSurvivors : property<int>
+    EscortTarget : property<int>
+    GetConditionKey()
+    GetContext()
+    GetCurrentSurvivors()
+    GetEscortTarget()
+    GetIsResolved()
+    GetIsResolvedSelf()
+    GetSurvivors()
+    IsResolved : property<bool>
+    IsResolvedSelf : property<bool>
+    SetActivateEscortNet()
+    SetSatisfyRecursiveNet()
+    Survivors : property<int>
+CConditionQuestExpeditionTextSource*
+    ConditionKey : property<rdsdk::CRDString>
+    Context : property<int>
+    GetConditionKey()
+    GetContext()
+    GetIsResolved()
+    GetIsResolvedSelf()
+    IsResolved : property<bool>
+    IsResolvedSelf : property<bool>
+    SetSatisfyRecursiveNet()
+CConditionQuestFollowShipTextSource*
+    ConditionKey : property<rdsdk::CRDString>
+    GetConditionKey()
+    GetIsResolved()
+    GetIsResolvedSelf()
+    GetWarningCountdown()
+    IsResolved : property<bool>
+    IsResolvedSelf : property<bool>
+    SetActivateFollowShipNet()
+    SetSatisfyRecursiveNet()
+    WarningCountdown : property<rdtime>
+CConditionQuestHitMovingTargetTextSource*
+    AddItemsToShipInRangeNet()
+    ConditionKey : property<rdsdk::CRDString>
+    GetConditionKey()
+    GetHitTarget()
+    GetIsResolved()
+    GetIsResolvedSelf()
+    GetItem()
+    GetItemAmount()
+    GetItemAmountCurrent()
+    GetItemPlace()
+    HitTarget : property<int>
+    IsResolved : property<bool>
+    IsResolvedSelf : property<bool>
+    Item : property<int>
+    ItemAmount : property<int>
+    ItemAmountCurrent : property<int>
+    ItemPlace : property<int>
+    SetSatisfyRecursiveNet()
+CConditionQuestSmugglerTextSource*
+    ConditionKey : property<rdsdk::CRDString>
+    GetConditionKey()
+    GetCurrentDeliveryAmount()
+    GetCurrentDeliveryObject()
+    GetIsResolved()
+    GetIsResolvedSelf()
+    GetWarningCountdown()
+    IsResolved : property<bool>
+    IsResolvedSelf : property<bool>
+    SetActivateTradingRaceQuestNet()
+    SetPerformItemTradeNet()
+    SetSatisfyRecursiveNet()
+    WarningCountdown : property<rdtime>
+CConditionQuestStatusQuoTextSource*
+    Amount : property<StatsValue>
+    ConditionKey : property<rdsdk::CRDString>
+    Context : property<int>
+    CurrentAmount : property<StatsValue>
+    GetAmount()
+    GetConditionKey()
+    GetContext()
+    GetCurrentAmount()
+    GetIsResolved()
+    GetIsResolvedSelf()
+    IsResolved : property<bool>
+    IsResolvedSelf : property<bool>
+    SetSatisfyRecursiveNet()
+CConditionQuestSustainTextSource*
+    Amount : property<StatsValue>
+    ConditionKey : property<rdsdk::CRDString>
+    Context : property<int>
+    CurrentAmount : property<StatsValue>
+    GetAmount()
+    GetConditionKey()
+    GetContext()
+    GetCurrentAmount()
+    GetIsResolved()
+    GetIsResolvedSelf()
+    GetTimeLimit()
+    IsResolved : property<bool>
+    IsResolvedSelf : property<bool>
+    SetSatisfyRecursiveNet()
+    TimeLimit : property<rdtime>
+CConditionQuestUseItemInAreaTextSource*
+    AddItemsToShipInRangeNet()
+    ConditionKey : property<rdsdk::CRDString>
+    GetConditionKey()
+    GetIsResolved()
+    GetIsResolvedSelf()
+    GetItem()
+    GetItemAmount()
+    GetItemAmountCurrent()
+    GetItemPlace()
+    IsResolved : property<bool>
+    IsResolvedSelf : property<bool>
+    Item : property<int>
+    ItemAmount : property<int>
+    ItemAmountCurrent : property<int>
+    ItemPlace : property<int>
+    SetSatisfyRecursiveNet()
+CConditionRecipeResearchCompletedTextSource*
+    ConditionKey : property<rdsdk::CRDString>
+    GetConditionKey()
+    GetIsResolved()
+    GetIsResolvedSelf()
+    GetResearchDesiredAmount()
+    IsResolved : property<bool>
+    IsResolvedSelf : property<bool>
+    ResearchDesiredAmount : property<int>
+    SetSatisfyRecursiveNet()
+CConditionShipsInRangeBaseTextSource*
+    ConditionKey : property<rdsdk::CRDString>
+    GetConditionKey()
+    GetIsResolved()
+    GetIsResolvedSelf()
+    IsResolved : property<bool>
+    IsResolvedSelf : property<bool>
+    SetIDontHaveAPurposeAndAmOnlyNeededForTextSourceInheritance()
+    SetSatisfyRecursiveNet()
+CConditionShipsInRangeTextSource*
+    ConditionKey : property<rdsdk::CRDString>
+    Context : property<int>
+    ExecutionObject : property<int>
+    GetConditionKey()
+    GetContext()
+    GetExecutionObject()
+    GetIsResolved()
+    GetIsResolvedSelf()
+    IsResolved : property<bool>
+    IsResolvedSelf : property<bool>
+    SetIDontHaveAPurposeAndAmOnlyNeededForTextSourceInheritance()
+    SetSatisfyRecursiveNet()
+CConditionTextSource*
+    ConditionKey : property<rdsdk::CRDString>
+    GetConditionKey()
+    GetIsResolved()
+    GetIsResolvedSelf()
+    IsResolved : property<bool>
+    IsResolvedSelf : property<bool>
+    SetSatisfyRecursiveNet()
+CConditionTimerTextSource*
+    ConditionKey : property<rdsdk::CRDString>
+    GetConditionKey()
+    GetIsResolved()
+    GetIsResolvedSelf()
+    GetTimeLimit()
+    IsResolved : property<bool>
+    IsResolvedSelf : property<bool>
+    SetSatisfyRecursiveNet()
+    TimeLimit : property<rdtime>
+CConstructionAreaTextSource*
+    AmountOfShares : property<int>
+    BuyShareCooldownRemaining : property<int>
+    BuyShareCooldownTime : property<int>
+    CityName : property<rdsdk::CRDStringW>
+    ClearReservation()
+    Economy : property<CAreaEconomy>
+    GetAmountOfShares()
+    GetBuyShareCooldownRemaining()
+    GetBuyShareCooldownTime()
+    GetCityName()
+    GetEconomy()
+    GetHappiness()
+    GetHasTradeRights()
+    GetID()
+    GetIncomePerShare()
+    GetIsArcticIllnesUnlocked()
+    GetIsBuyShareBlocked()
+    GetIsDuplicate()
+    GetIsExplosionUnlocked()
+    GetIsFireUnlocked()
+    GetIsIllnessUnlocked()
+    GetIsNextWarBlocked()
+    GetIsOwnedByAnyone()
+    GetIsOwnedByCurrentParticipant()
+    GetIsRiotUnlocked()
+    GetIsTakeoverBlocked()
+    GetIslandWarActive()
+    GetKontorID()
+    GetMilitaryTakeoverChanceStart()
+    GetMilitaryTakeoverCurrentMorale()
+    GetMilitaryTakeoverCurrentSurrenderChance()
+    GetMilitaryTakeoverInfluenceCost()
+    GetMilitaryTakeoverSpareInfluenceCost()
+    GetOwner()
+    GetOwnerName()
+    GetOwnerProfile()
+    GetPassiveTrade()
+    GetPercentOwnedShares()
+    GetReservationCost()
+    GetReservationOwnerName()
+    GetTakeoverChance()
+    GetTakeoverMinimum()
+    GetTotalDebt()
+    GetTotalIncome()
+    GetTotalShareIncome()
+    GetVisitors()
+    GetWarTimer()
+    Happiness : property<CAreaHappinessManager>
+    HasTradeRights : property<bool>
+    ID : property<AreaID>
+    IncomePerShare : property<int>
+    IsArcticIllnesUnlocked : property<bool>
+    IsBuyShareBlocked : property<bool>
+    IsExplosionUnlocked : property<bool>
+    IsFireUnlocked : property<bool>
+    IsIllnessUnlocked : property<bool>
+    IsNextWarBlocked : property<rdtime>
+    IsOwnedByAnyone : property<bool>
+    IsOwnedByCurrentParticipant : property<bool>
+    IsRiotUnlocked : property<bool>
+    IsTakeoverBlocked : property<bool>
+    IslandWarActive : property<bool>
+    KontorID : property<GameObjectID>
+    MilitaryTakeoverChanceStart : property<int>
+    MilitaryTakeoverCurrentMorale : property<int>
+    MilitaryTakeoverCurrentSurrenderChance : property<int>
+    MilitaryTakeoverSpareInfluenceCost : property<int>
+    Owner : property<int>
+    OwnerName : property<rdsdk::CRDStringW>
+    PassiveTrade : property<CPassiveTradeController>
+    PercentOwnedShares : property<int>
+    ReservationCost : property<int>
+    ReservationOwnerName : property<rdsdk::CRDStringW>
+    ReserveIslandInt()
+    SetBuyShare()
+    SetHostileTakeover()
+    SetOpenMilitaryResultScreen()
+    SetResetCooldown()
+    SetSellShare()
+    TakeoverChance : property<int>
+    TakeoverMinimum : property<int>
+    TotalDebt : property<int>
+    TotalIncome : property<int>
+    TotalShareIncome : property<float>
+    Visitors : property<CAreaVisitors>
+    WarTimer : property<rdtime>
+CCorporationDlcUpgradeManagerTextSource*
+    GetUpgradeDifficultyBool()
+    GetUpgradeDifficultyChoice()
+    SetToggleDLCActivation()
+    SetUpgradeDifficultyBool()
+    SetUpgradeDifficultyChoice()
+CCorporationStatsTextSource*
+    GetCounter()
+CDaytimeManagerTextSource*
+    DaytimeString : property<rdsdk::CRDStringW>
+    GetDaytimeString()
+    SetDaytime()
+    SetDaytimePreset()
+    SetDaytimeSetting()
+    ToggleDaytimeAdvancing()
+CDebugRenderManagerTextSource*
+    ChanceRandomArea : property<float>
+    CreateMemorySnapshot()
+    GetChanceRandomArea()
+    GetLocalInfluenceRandomArea()
+    GetLocalSizeRandomArea()
+    GetMainSizeRandomArea()
+    GetSeedRandomArea()
+    ListTypes()
+    LocalInfluenceRandomArea : property<float>
+    LocalSizeRandomArea : property<float>
+    MainSizeRandomArea : property<float>
+    OnClickEvent()
+    SaveMemoryInfo()
+    SeedRandomArea : property<float>
+    SelectMemorySnapshot()
+    SetChanceRandomArea()
+    SetLocalInfluenceRandomArea()
+    SetLocalSizeRandomArea()
+    SetMainSizeRandomArea()
+    SetMemoryAllocationSamplingContext()
+    SetMemoryAllocationSamplingMax()
+    SetMemoryAllocationSamplingPeriod()
+    SetMemoryDebugBreakContext()
+    SetMemoryDebugBreakType()
+    SetMemoryDisplayThreshold()
+    SetSeedRandomArea()
+    SetToggleShowQuestHint()
+    StartPerformanceTracking()
+    StartSamplingContext()
+    StopPerformanceTracking()
+    StopSamplingContext()
+    ToggleHeatProviders()
+    ToggleHeated()
+    ToggleMemResourcesVisibility()
+    ToggleMemTreeVisibility()
+    WritePerformanceTracking()
+CDesyncRecoverFlowTextSource*
+CDifficultyHelperTextSource*
+    GetDifficultySelection()
+    GetDifficultySelectionAsBool()
+    SetDifficultySelection()
+    SetDifficultySelectionAsBool()
+CDiscoveryManagerTextSource*
+    HideAll()
+    HideParticipant()
+    SetDebugCommand()
+    ShowAll()
+    ShowParticipant()
+    ToggleDebugOption()
+CEconomyManagerTextSource*
+    GetMaxReachedPopulationCount()
+    GetMetaStorage()
+    GetPopulationCount()
+    GetRegisteredDeltaConsumption()
+    GetRegisteredDeltaProduction()
+    MetaStorage : property<CMetaEconomy>
+    PopulationCount : property<int>
+CEconomyStatisticManagerTextSource*
+    GetHistory()
+    GetItemOwned()
+    GetNumOfSelectedAreas()
+    GetPopulationStatistic()
+    GetProductionStatistic()
+    History : property<CStatisticsHistoryData>
+    NumOfSelectedAreas : property<int>
+    PopulationStatistic : property<CPopulationStatistics>
+    ProductionStatistic : property<CProductionStatistics>
+    SetDebugAreaGuid()
+    SetDebugEnabled()
+    SetDebugSessionGuid()
+    SetSelectedItem()
+CEngineMetricInfosTextSource*
+    ResetPropertySearch()
+    SetClearParticipantFilter()
+    SetPropertySearch()
+    SetUpdatePropertyMeshStatistic()
+    ToggleParticipant()
+    ToggleProperty()
+    ToggleSession()
+CExpeditionTextSource*
+    CurrentEvent : property<int>
+    Days : property<int>
+    EventCountdown : property<rdtime>
+    ExpeditionShip : property<CGameObject>
+    ExpeditionShipReturning : property<bool>
+    ExpeditionShipStarting : property<bool>
+    GetCurrentEvent()
+    GetDays()
+    GetEventCountdown()
+    GetExpeditionShip()
+    GetExpeditionShipReturning()
+    GetExpeditionShipStarting()
+    GetGuid()
+    GetMaxStartMoralePoints()
+    GetMorale()
+    GetOptionAttributeLevel()
+    GetOptionAttributeLevelDescription()
+    GetOptionAttributeSum()
+    GetRequirement()
+    GetRequirementConsumeAmount()
+    GetThreatDescription()
+    GetTravelTimeLeft()
+    Guid : property<int>
+    MaxStartMoralePoints : property<int>
+    Morale : property<int>
+    SetCheatCurrentEvent()
+    SetCheatEndExpedition()
+    SetCheatEventCountdown()
+    SetCheatSetCurrentDecision()
+    SetDiscardExpedition()
+    SetEndExpedition()
+    SetMorale()
+    SetOpenEventUI()
+    SetResolveDecision()
+    TravelTimeLeft : property<rdtime>
+CFactoryAssetTextSource*
+    GetGuid()
+    GetHasConsumption()
+    GetHasProduction()
+    GetIcon()
+    GetIsRecipeFactory()
+    GetText()
+    Guid : property<int>
+    HasConsumption : property<bool>
+    HasProduction : property<bool>
+    Icon : property<rdsdk::CRDStringW>
+    IsRecipeFactory : property<bool>
+    Text : property<rdsdk::CRDStringW>
+CFetchSavegameFlowTextSource*
+    FetchSavegameErrorCode : property<rdsdk::CRDString>
+    GetFetchSavegameErrorCode()
+CFilteredObjectListsTextSource*
+    GetBuildingsWithGameLogicCount()
+CFullscreenMovieQueueManagerTextSource*
+    SetEnqueueMovieGUID()
+CGUIManagerTextSource*
+    SetTogglePause()
+CGameClockTextSource*
+    CorporationTime : property<CorporationTime>
+    DecreaseGameSpeed()
+    GetCorporationTime()
+    IncreaseGameSpeed()
+    SetSetGameSpeed()
+    ToggleAsSlowAsPossible()
+CGameHelperClassesTextSource*
+    GetLocaHelper()
+    LocaHelper : property<CLocaHelper>
+CGameManagerTextSource*
+    GetLocaHelper()
+    LocaHelper : property<CLocaHelper>
+    PushSavegameQuota()
+    SetDebugDownloadSnapshot()
+    SetDebugSaveWithoutProperty()
+    SetDebugUploadSnapshot()
+    SetEnableShowAssertDialog()
+    SetPerformanceTimerGuid()
+    SetSaveGame()
+    SetSaveGameWithPopup()
+    SetStartSessionLoad()
+CGameObjectManagerTextSource*
+    GetObject()
+    GetObjectAnyState()
+    GetObjectByName()
+    SetDebugObject()
+    SetDebugObjectGUID()
+    SetSelectedAreaID()
+CGameObjectTextSource*
+    Area : property<CConstructionArea>
+    AreaManager : property<CAreaManager>
+    Attackable : property<CPropertyAttackable>
+    Attacker : property<CPropertyAttacker>
+    Bombarder : property<CPropertyBombarder>
+    BusStop : property<CPropertyBusStop>
+    Collectable : property<CPropertyCollectable>
+    CommandQueue : property<CPropertyCommandQueue>
+    ConstructionAI : property<CPropertyConstructionAI>
+    Culture : property<CPropertyCulture>
+    DelayedConstruction : property<CPropertyDelayedConstruction>
+    Distribution : property<CPropertyDistribution>
+    Dockland : property<CPropertyDockland>
+    Downgradability : property<CUpgradabilityChecker>
+    Dying : property<CPropertyDying>
+    EcoProvider : property<CPropertyEcoSystemProvider>
+    Electric : property<CPropertyElectrifiable>
+    Expedition : property<CExpedition>
+    Factory : property<CPropertyFactory7>
+    FloorAddability : property<CUpgradabilityChecker>
+    FloorStack : property<CPropertyFloorStackOwner>
+    FreeArea : property<CPropertyFreeAreaProductivity>
+    GUID : property<int>
+    GetArea()
+    GetAreaManager()
+    GetAttackable()
+    GetAttacker()
+    GetBombarder()
+    GetBusStop()
+    GetCollectable()
+    GetCommandQueue()
+    GetConstructionAI()
+    GetCulture()
+    GetDelayedConstruction()
+    GetDistribution()
+    GetDockland()
+    GetDowngradability()
+    GetDying()
+    GetEcoProvider()
+    GetElectric()
+    GetExpedition()
+    GetFactory()
+    GetFloorAddability()
+    GetFloorStack()
+    GetFreeArea()
+    GetGUID()
+    GetHacienda()
+    GetHasAlternativeGrassColor()
+    GetHasVariations()
+    GetIncidentResolver()
+    GetInfectable()
+    GetInfluenceSource()
+    GetIrrigationSouce()
+    GetIsBlueprunt()
+    GetIsCulturalModule()
+    GetIsCultureMainBuilding()
+    GetIsKontor()
+    GetIsMonument()
+    GetIsOwnedByCurrentParticipant()
+    GetIsProduction()
+    GetIsResidence()
+    GetIsWarehouse()
+    GetItemContainer()
+    GetItemCrafter()
+    GetLifetime()
+    GetLogistic()
+    GetMaintenance()
+    GetMesh()
+    GetModule()
+    GetModuleOwner()
+    GetMonument()
+    GetMotor()
+    GetNameable()
+    GetOwner()
+    GetPalace()
+    GetPalaceMinistry()
+    GetPausable()
+    GetPier()
+    GetPirate()
+    GetRandomMapObject()
+    GetRecipeBuilding()
+    GetRenovatability()
+    GetRepair()
+    GetResidence()
+    GetRiver()
+    GetSellable()
+    GetSessionGuid()
+    GetShipIncident()
+    GetShipMaintenance()
+    GetShipyard()
+    GetStatic()
+    GetTradeRouteVehicle()
+    GetTrader()
+    GetUpgradability()
+    GetVisitorHarbor()
+    GetWalking()
+    GetWarehouse()
+    GetWatered()
+    Hacienda : property<CPropertyHacienda>
+    HasAlternativeGrassColor : property<bool>
+    HasVariations : property<bool>
+    IncidentResolver : property<CPropertyIncidentResolver>
+    Infectable : property<CPropertyIncidentInfectable>
+    InfluenceSource : property<CPropertyInfluenceSource>
+    IrrigationSouce : property<CPropertyIrrigationSource>
+    IsBlueprunt : property<bool>
+    IsCulturalModule : property<bool>
+    IsCultureMainBuilding : property<bool>
+    IsKontor : property<bool>
+    IsMonument : property<bool>
+    IsOwnedByCurrentParticipant : property<bool>
+    IsProduction : property<bool>
+    IsResidence : property<bool>
+    IsWarehouse : property<bool>
+    ItemContainer : property<CPropertyItemContainer>
+    ItemCrafter : property<CPropertyItemCrafter>
+    Lifetime : property<CPropertyLifetime>
+    Logistic : property<CLogisticNode>
+    Maintenance : property<CPropertyMaintenance>
+    Mesh : property<CPropertyMesh>
+    Module : property<CPropertyBuildingModule>
+    ModuleOwner : property<CPropertyModuleOwner>
+    Monument : property<CPropertyMonument>
+    Motor : property<CPropertyMotorizable>
+    Nameable : property<CPropertyNameable>
+    Owner : property<int>
+    Palace : property<CPropertyPalace>
+    PalaceMinistry : property<CPropertyPalaceMinistry>
+    Pausable : property<CPropertyPausable>
+    Pier : property<CPropertyLoadingPier>
+    Pirate : property<CPropertyPirate>
+    RandomMapObject : property<CPropertyRandomMapObject>
+    RecipeBuilding : property<CPropertyRecipeBuilding>
+    Renovatability : property<CRenovatabilityChecker>
+    Repair : property<CPropertyRepairCrane>
+    Residence : property<CPropertyResidence7>
+    River : property<CPropertyRiver>
+    Sellable : property<CPropertySellable>
+    SessionGuid : property<int>
+    SetChangeSkin()
+    SetCycleSkins()
+    SetDowngrade()
+    SetMove()
+    SetUpgrade()
+    ShipIncident : property<CPropertyShipIncident>
+    ShipMaintenance : property<CPropertyShipMaintenance>
+    Shipyard : property<CPropertyShipyard>
+    Static : property<CAsset>
+    TradeRouteVehicle : property<CPropertyTradeRouteVehicle>
+    Trader : property<CPropertyTrader>
+    Upgradability : property<CUpgradabilityChecker>
+    VisitorHarbor : property<CPropertyVisitorHarbor>
+    Walking : property<CPropertyWalking>
+    Warehouse : property<CPropertyWarehouse>
+    Watered : property<CPropertyWatered>
+CGamePlayRecorderTextSource*
+    SetAddToComplexFilter()
+    SetClearComplexFilter()
+    SetEditSimpleFilter()
+    SetEnableEventStringChecks()
+    SetEnableVehicleChecks()
+    SetRecordingName()
+    SetRemoveFromComplexFilter()
+    SetSaveFilter()
+    SetSelectComplexOption()
+    SetSelectSubPage()
+CGameSetupManagerTextSource*
+    GetCompanyName()
+    GetGetSettingsName()
+    GetIsCreativeMode()
+    GetIsDLCActive()
+    GetIsDlcCommonlyAvailable()
+    GetIsMultiPlayerGame()
+    GetIsNextCampaignActive()
+    GetIsNextCreativeMode()
+    GetRandomSeed()
+    GetSettingsFileName()
+    GetSettingsName : property<rdsdk::CRDStringW>
+    IsCreativeMode : property<bool>
+    IsMultiPlayerGame : property<bool>
+    IsNextCampaignActive : property<bool>
+    IsNextCreativeMode : property<bool>
+    RandomSeed : property<int>
+    SetDifficultyNet()
+    SetDifficultyPreset()
+    SetInitNewRandomSeed()
+    SetLoadSettings()
+    SetRandomSeed()
+    SetResetPlayerPossession()
+    SetSaveSettings()
+    SetSaveSettingsConsole()
+    SetSetPlayerPossession()
+    SetSetSettingsName()
+    SettingsFileName : property<rdsdk::CRDStringW>
+CGameToolOneDataHelperTextSource*
+    FirstPartyServiceName : property<rdsdk::CRDStringW>
+    FirstPartySubscriptionServiceName : property<rdsdk::CRDStringW>
+    GetCanBuildingEquipItems()
+    GetFirstPartyServiceName()
+    GetFirstPartySubscriptionServiceName()
+    GetIsBusHotspot()
+    GetIsConstructionMenuSubCategoryAsset()
+    GetUnlockTriggerForAsset()
+    SetPlotConstructionMenuContent()
+    SetTriggerRevertScenarios()
+    SetTriggerScenarioTest()
+CGamepadActionManagerTextSource*
+    GetGamepadActionTooltip()
+    GetGamepadButtonTooltip()
+CGenericPopupManagerTextSource*
+    ClosePopup()
+    GetRefGUID()
+    RefGUID : property<int>
+CGlobalCheatsTextSource*
+    ConstructionAIEnabled : property<bool>
+    DeferExpensiveEconomy : property<bool>
+    DisableUndiscovered()
+    DisableWinLoseConditions()
+    EconomySpeed : property<float>
+    EnableHardFarms()
+    EnableRealWindSystem()
+    GetConstructionAIEnabled()
+    GetDeferExpensiveEconomy()
+    GetEconomySpeed()
+    GetIgnoreBuildingCosts()
+    GetIgnoreFertilities()
+    GetIncidentsDisabled()
+    GetIsAttackDebugView()
+    GetIsElectricityCheated()
+    GetIsLOSDebugView()
+    GetIsProductivityCheated()
+    GetIsStartWithConstructionAIDebuggingEnabled()
+    GetIsUndiscoveredDisabled()
+    GetIsWinLoseConditionsDisabled()
+    GetSuperShipSpeedEnabled()
+    IgnoreBuildingCosts : property<bool>
+    IgnoreFertilities : property<bool>
+    IncidentsDisabled : property<bool>
+    IsAttackDebugView : property<bool>
+    IsElectricityCheated : property<bool>
+    IsLOSDebugView : property<bool>
+    IsProductivityCheated : property<bool>
+    IsStartWithConstructionAIDebuggingEnabled : property<bool>
+    IsUndiscoveredDisabled : property<bool>
+    IsWinLoseConditionsDisabled : property<bool>
+    LoadLivePP()
+    SetEconomySpeed()
+    StartWithConstructionAIDebugging()
+    SuperShipSpeedEnabled : property<bool>
+    ToggleAttackDebugView()
+    ToggleBlockBannerNotifications()
+    ToggleConstructionAIEnabled()
+    ToggleDeferExpensiveEconomy()
+    ToggleDeferExpensiveQuestSystem()
+    ToggleElectricity()
+    ToggleExtendedDebugging()
+    ToggleFluidResidentSettleBehaviour()
+    ToggleGearPerfProfiler()
+    ToggleIgnoreBuildingCosts()
+    ToggleIgnoreFertilities()
+    ToggleIncidents()
+    ToggleLOSDebugView()
+    ToggleMemoryTracking()
+    ToggleProductivity()
+    ToggleSuperShipSpeed()
+    ToggleUnlockAllForHumans()
+    ToggleUpgradeCheck()
+CGreenGameJamHelperTextSource*
+    GetHarshAirEventActive()
+    GetHarshEventActive()
+    GetHarshSoilEventActive()
+    GetHarshWaterEventActive()
+    HarshAirEventActive : property<bool>
+    HarshSoilEventActive : property<bool>
+    HarshWaterEventActive : property<bool>
+CHappyDayEventManagerTextSource*
+    GetTimeNotification()
+    SetTimeNotification()
+    SetTriggerHappyDay()
+    SetUnixTriggerHappyDay()
+    TimeNotification : property<float>
+CHighscoreDataTextSource*
+    AirshipScore : property<int>
+    AttractivenessCategory : property<int>
+    CompletedSetsScore : property<int>
+    DifficultyFactor : property<float>
+    DiscoveredItemsScore : property<int>
+    EconomicCategory : property<int>
+    FleetCategory : property<int>
+    GetAirshipScore()
+    GetAttractivenessCategory()
+    GetCompletedSetsScore()
+    GetDifficultyFactor()
+    GetDiscoveredItemsScore()
+    GetEconomicCategory()
+    GetFleetCategory()
+    GetHighscore()
+    GetItemCategory()
+    GetMilitaryShipScore()
+    GetPopulationCategory()
+    GetPopulationScore()
+    GetProductionStorageCategory()
+    GetSessionBalanceScore()
+    GetShipMaintenanceScore()
+    GetSocketedItemsScore()
+    GetTotalAttractivenessScore()
+    GetTotalProductionScore()
+    GetTotalStorageScore()
+    GetTradeShipScore()
+    GetUrbanizationScore()
+    ItemCategory : property<int>
+    MilitaryShipScore : property<int>
+    PopulationCategory : property<int>
+    ProductionStorageCategory : property<int>
+    ShipMaintenanceScore : property<int>
+    SocketedItemsScore : property<int>
+    TotalAttractivenessScore : property<int>
+    TotalProductionScore : property<int>
+    TotalStorageScore : property<int>
+    TradeShipScore : property<int>
+    UrbanizationScore : property<int>
+CIncidentChanceSourceDescTextSource*
+    GetIconGuid()
+    GetSubChance()
+    GetTextGuid()
+    IconGuid : property<int>
+    SubChance : property<float>
+    TextGuid : property<int>
+CIncidentChancesTextSource*
+    GetTotalChance()
+    TotalChance : property<float>
+CIncidentManagerTextSource*
+    CheatUnlockAllIncidents()
+    DebugIncidentLookAt()
+    GetIncident()
+    GetInfectionChanceSourceNotificationText()
+    SetDebugIncidentType()
+    SetDebugMode()
+    SetDebugRenderMode()
+    ToggleDontSendResolver()
+    ToggleRenderFlag()
+    ToggleSpreading()
+    ToggleUnlockIncident()
+CInfoTipContextValueTextSource*
+    AsBool : property<bool>
+    AsFloat : property<float>
+    AsInt : property<int>
+    AsString : property<rdsdk::CRDStringW>
+    GetAsBool()
+    GetAsFloat()
+    GetAsInt()
+    GetAsString()
+CInfoTipManagerTextSource*
+    GetCheckInfoTipSource()
+    GetContextValue()
+    GetIsContextEmpty()
+    GetIsContextValueSet()
+    GetIsRefOidSet()
+    IsContextEmpty : property<bool>
+    IsRefOidSet : property<bool>
+    SetSetRefGuid()
+    SetSetRefOid()
+CInputManagerTextSource*
+    DebugModeEnabled : property<bool>
+    GetDebugModeEnabled()
+    SetDebugModeEnabled()
+CIrrigationManagerTextSource*
+    DebugReInitGrids()
+CItemAssetTextSource*
+    AddAssemblyOptionsCount : property<int>
+    AddAssemblyOptionsFormatted : property<rdsdk::CRDStringW>
+    AddedFertility : property<int>
+    AdditionalAttractiveness : property<int>
+    AdditionalAttractivenessPerSet : property<int>
+    AdditionalInfluence : property<int>
+    AdditionalInfluencePerModule : property<int>
+    AdditionalMonumentRewardAmount : property<int>
+    AdditionalOutputCount : property<int>
+    AdditionalOutputProductsFormatted : property<rdsdk::CRDStringW>
+    AdditionalServiceRange : property<int>
+    AdditionalSlotAmount : property<int>
+    AllProvidedNeedsFormatted : property<rdsdk::CRDStringW>
+    AllSubstituteNeedsFormatted : property<rdsdk::CRDStringW>
+    Allocation : property<rdsdk::CRDStringW>
+    AllocationTextGUID : property<int>
+    AreaTolerance : property<int>
+    BlockBuyingShares : property<bool>
+    BlockHostileTakeover : property<bool>
+    DivingRarityUpgradesFormatted : property<rdsdk::CRDStringW>
+    EffectTargetCount : property<int>
+    ElectricityBoostIncrease : property<int>
+    EnablesSelfHealDuringCombat : property<bool>
+    GetAddAssemblyOptionsCount()
+    GetAddAssemblyOptionsFormatted()
+    GetAddedFertility()
+    GetAdditionalAttractiveness()
+    GetAdditionalAttractivenessPerSet()
+    GetAdditionalInfluence()
+    GetAdditionalInfluencePerModule()
+    GetAdditionalMonumentRewardAmount()
+    GetAdditionalOutputAmount()
+    GetAdditionalOutputCount()
+    GetAdditionalOutputCycle()
+    GetAdditionalOutputForceProductSameAsFactoryOutput()
+    GetAdditionalOutputProduct()
+    GetAdditionalOutputProductsFormatted()
+    GetAdditionalServiceRange()
+    GetAdditionalSlotAmount()
+    GetAllProvidedNeedsFormatted()
+    GetAllSubstituteNeedsFormatted()
+    GetAllocation()
+    GetAllocationTextGUID()
+    GetAreaTolerance()
+    GetBlockBuyingShares()
+    GetBlockHostileTakeover()
+    GetDivingRarityUpgradesFormatted()
+    GetEffectTarget()
+    GetEffectTargetCount()
+    GetElectricityBoostIncrease()
+    GetEnablesSelfHealDuringCombat()
+    GetGlobalBuffCountdown()
+    GetGoodConsumptionAllProvidedNeedsFormatted()
+    GetGoodConsumptionAmountInPercent()
+    GetGoodConsumptionAmountProvidedInPercent()
+    GetGoodConsumptionCount()
+    GetGoodConsumptionIncreasedAmountInPercent()
+    GetGoodConsumptionIncreasedCount()
+    GetGoodConsumptionIncreasedNeed()
+    GetGoodConsumptionProvidedNeed()
+    GetGoodGenerationPoolFormatted()
+    GetGoodGenerationProbability()
+    GetGuid()
+    GetHappinessIgnoresMorale()
+    GetHasDivingRarityUpgrades()
+    GetHasMultipleSameGoodConsumption()
+    GetIcon()
+    GetInputAmountUpgradeAmount()
+    GetInputAmountUpgradeCount()
+    GetInputAmountUpgradeProduct()
+    GetInputBenefitAllAdditionaResearchFormatted()
+    GetInputBenefitAllAdditionalHappinessFormatted()
+    GetInputBenefitAllAdditionalHeatFormatted()
+    GetInputBenefitAllAdditionalMoneyFormatted()
+    GetInputBenefitAllAdditionalSupplyFormatted()
+    GetInputBenefitModifierAdditionalHappiness()
+    GetInputBenefitModifierAdditionalHeat()
+    GetInputBenefitModifierAdditionalMoney()
+    GetInputBenefitModifierAdditionalResearch()
+    GetInputBenefitModifierAdditionalSupply()
+    GetInputBenefitModifierCount()
+    GetInputBenefitModifierProduct()
+    GetIsFluffItem()
+    GetIsGlobalBuffTimed()
+    GetIsInputBenefitModifierProvidingAnyHappiness()
+    GetIsInputBenefitModifierProvidingAnyHeat()
+    GetIsInputBenefitModifierProvidingAnyMoney()
+    GetIsInputBenefitModifierProvidingAnyResearch()
+    GetIsInputBenefitModifierProvidingAnySupply()
+    GetIsItemActionKamikaze()
+    GetIsItemActionNuke()
+    GetIsUsingHitpointDamageEffect()
+    GetIsUsingMoraleDamageEffect()
+    GetIslandStorageIncrease()
+    GetIslandWorkforceIncrease()
+    GetIslandWorkforceIncreaseCount()
+    GetItemOrBuffEffectTargetsFormatted()
+    GetItemSetUpgrade()
+    GetItemSetUpgradeCount()
+    GetItemSetUpgradesFormatted()
+    GetNeedProvidesNeedCount()
+    GetOverrideSpecialistPool()
+    GetPierLoadingSpeedIncrease()
+    GetPirateFlagActive()
+    GetProductivityIncrease()
+    GetProjectileInnerDamage()
+    GetProjectileOuterDamageRadius()
+    GetReplaceAssemblyOptionsCount()
+    GetReplaceAssemblyOptionsNewFormatted()
+    GetReplaceInputCount()
+    GetReplaceInputNewInput()
+    GetReplaceInputNewInputsFormatted()
+    GetReplaceInputOldInput()
+    GetReplaceInputOldInputsFormatted()
+    GetReplacingWorkforce()
+    GetResolverUnitCount()
+    GetResolverUnitDecreaseRateInPercent()
+    GetResolverUnitMovementSpeedInPercent()
+    GetSpecialUnitHappinessThresholdUpgrade()
+    GetSpecialistSpawnProbabilityIfPercent()
+    GetText()
+    GetUsedProjectile()
+    GetWhiteFlagActive()
+    GetWorforceDecrease()
+    GlobalBuffCountdown : property<rdtime>
+    GoodConsumptionAllProvidedNeedsFormatted : property<rdsdk::CRDStringW>
+    GoodConsumptionCount : property<int>
+    GoodConsumptionIncreasedCount : property<int>
+    GoodGenerationPoolFormatted : property<rdsdk::CRDStringW>
+    GoodGenerationProbability : property<int>
+    Guid : property<int>
+    HappinessIgnoresMorale : property<bool>
+    HasDivingRarityUpgrades : property<bool>
+    HasMultipleSameGoodConsumption : property<bool>
+    Icon : property<rdsdk::CRDStringW>
+    InputAmountUpgradeCount : property<int>
+    InputBenefitAllAdditionaResearchFormatted : property<rdsdk::CRDStringW>
+    InputBenefitAllAdditionalHappinessFormatted : property<rdsdk::CRDStringW>
+    InputBenefitAllAdditionalHeatFormatted : property<rdsdk::CRDStringW>
+    InputBenefitAllAdditionalMoneyFormatted : property<rdsdk::CRDStringW>
+    InputBenefitAllAdditionalSupplyFormatted : property<rdsdk::CRDStringW>
+    InputBenefitModifierCount : property<int>
+    IsFluffItem : property<bool>
+    IsGlobalBuffTimed : property<bool>
+    IsInputBenefitModifierProvidingAnyHappiness : property<bool>
+    IsInputBenefitModifierProvidingAnyHeat : property<bool>
+    IsInputBenefitModifierProvidingAnyMoney : property<bool>
+    IsInputBenefitModifierProvidingAnyResearch : property<bool>
+    IsInputBenefitModifierProvidingAnySupply : property<bool>
+    IsItemActionKamikaze : property<bool>
+    IsItemActionNuke : property<bool>
+    IsUsingHitpointDamageEffect : property<bool>
+    IsUsingMoraleDamageEffect : property<bool>
+    IslandStorageIncrease : property<int>
+    IslandWorkforceIncreaseCount : property<int>
+    ItemOrBuffEffectTargetsFormatted : property<rdsdk::CRDStringW>
+    ItemSetUpgradeCount : property<int>
+    ItemSetUpgradesFormatted : property<rdsdk::CRDStringW>
+    NeedProvidesNeedCount : property<int>
+    OverrideSpecialistPool : property<int>
+    PierLoadingSpeedIncrease : property<int>
+    PirateFlagActive : property<bool>
+    ProductivityIncrease : property<int>
+    ProjectileInnerDamage : property<float>
+    ProjectileOuterDamageRadius : property<float>
+    ReplaceAssemblyOptionsCount : property<int>
+    ReplaceAssemblyOptionsNewFormatted : property<rdsdk::CRDStringW>
+    ReplaceInputCount : property<int>
+    ReplaceInputNewInputsFormatted : property<rdsdk::CRDStringW>
+    ReplaceInputOldInputsFormatted : property<rdsdk::CRDStringW>
+    ReplacingWorkforce : property<int>
+    ResolverUnitCount : property<int>
+    ResolverUnitDecreaseRateInPercent : property<int>
+    ResolverUnitMovementSpeedInPercent : property<int>
+    SpecialUnitHappinessThresholdUpgrade : property<int>
+    SpecialistSpawnProbabilityIfPercent : property<int>
+    Text : property<rdsdk::CRDStringW>
+    UsedProjectile : property<int>
+    WhiteFlagActive : property<bool>
+    WorforceDecrease : property<int>
+CItemSessionManagerTextSource*
+    DraggedItemGUID : property<int>
+    GetBuffFluff()
+    GetDraggedItemGUID()
+    SetCheatAllItems()
+    SetCheatItem()
+CLoadingPierManagerTextSource*
+    SetDebugDrawing()
+    UpdateHarborQueuePointsDebug()
+CLocaHelperTextSource*
+    SetSelectProfile()
+CLogisticNodeTextSource*
+    GetAvailableAmount()
+    GetAvailableTransporterCount()
+    GetCurrentTransporterCount()
+    GetFreeSpace()
+    GetMaxTransporterCount()
+    GetReservedStorageAmount()
+    GetStorageAmount()
+    GetStorageCapacity()
+CMemorizeManagerTextSource*
+CMetaEconomyTextSource*
+    AddAmount()
+    GetAvailableAmount()
+    GetAvailableTransporterCount()
+    GetCurrentTransporterCount()
+    GetEconomyModifier()
+    GetFreeSpace()
+    GetMaxTransporterCount()
+    GetNextResearchCapIncrease()
+    GetNextResearchCapIncreaseRequirement()
+    GetResearchPerMinute()
+    GetResearchPerPopulation()
+    GetReservedStorageAmount()
+    GetStorageAmount()
+    GetStorageCapacity()
+    NextResearchCapIncrease : property<int>
+    NextResearchCapIncreaseRequirement : property<int>
+    ResearchPerMinute : property<int>
+    SetEconomyModifier()
+CMetaGameLoaderTextSource*
+    PushSavegameQuota()
+    SetSaveGame()
+    SetSaveGameWithPopup()
+CMetaGameManagerTextSource*
+    GetActiveSessionGUIDOfPeerInt()
+CMetaGameObjectManagerTextSource*
+    CheatLookAtObject()
+    CheatLookAtPosition()
+    GetObject()
+    LookAtObject()
+CMetaGameObjectTextSource*
+    BuyShares : property<CMetaPropertyBuyShares>
+    ConstructionAI2 : property<CMetaPropertyConstructionAI>
+    Diplomacy : property<CMetaPropertyDiplomacy>
+    GetBuyShares()
+    GetConstructionAI2()
+    GetDiplomacy()
+    GetGuid()
+    GetHighscore()
+    GetKontorOwner()
+    GetProfile()
+    GetProfileCounter()
+    Guid : property<int>
+    Highscore : property<CMetaPropertyHighscore>
+    KontorOwner : property<CMetaPropertyKontorOwner>
+    Profile : property<CMetaPropertyProfile>
+    ProfileCounter : property<CMetaPropertyProfileCounter>
+CMetaIncidentManagerTextSource*
+    TogglePause()
+CMetaMoneyManagerTextSource*
+    CharterShipIncome : property<int>
+    GetCharterShipIncome()
+    GetMaintenanceIncome()
+    GetNewspaperIncome()
+    GetPopulationIncome()
+    GetRoyalTaxesIncome()
+    GetShareIncome()
+    GetShareLoosings()
+    GetSkyscraperMaintenanceIncome()
+    GetTotalIncome()
+    GetTradeIncome()
+    GetTradeShipIncome()
+    GetVisitorIncome()
+    GetWarShipIncome()
+    MaintenanceIncome : property<int>
+    NewspaperIncome : property<int>
+    RoyalTaxesIncome : property<int>
+    ShareIncome : property<int>
+    ShareLoosings : property<int>
+    SkyscraperMaintenanceIncome : property<int>
+    TotalIncome : property<int>
+    TradeIncome : property<int>
+    TradeShipIncome : property<int>
+    VisitorIncome : property<int>
+    WarShipIncome : property<int>
+CMetaPropertyBuildPermitsTextSource*
+    CheatAddBuildingPermits()
+    GetBuildPermits()
+    GetNeedsBuildPermit()
+CMetaPropertyBuySharesTextSource*
+    SetCalcPrio()
+CMetaPropertyConstructionAITextSource*
+    CheatEnterNextSession()
+    CheatEnterSession()
+    GetMetaShipHandler()
+    MetaShipHandler : property<CAIMetaShipHandler>
+CMetaPropertyDiplomacyTextSource*
+    Alliance()
+    SendSmallGift()
+    War()
+CMetaPropertyExpeditionUserTextSource*
+    AddExpedition()
+    AddLabyrinthConnection : property<bool>
+    AddLabyrinthRoom : property<bool>
+    CheatSetCurrentDecision()
+    Event : property<CExpedition>
+    ExpeditionCount : property<int>
+    GetAddLabyrinthConnection()
+    GetAddLabyrinthRoom()
+    GetByGUID()
+    GetEvent()
+    GetExpeditionByShip()
+    GetExpeditionCount()
+    GetFeedOptionMoraleCostFactor()
+    GetOverview()
+    GetTracker()
+    Overview : property<CExpedition>
+    SetCheatEndExpeditions()
+    SetClearLabyrinth()
+    SetDiscardExpeditionConditional()
+    SetDiscardExpeditionDirectly()
+    SetDistributeExpedition()
+    SetGenerateLabyrinth()
+    SetGenerateLabyrinthMaxLayers()
+    SetGenerateLabyrinthMaxRoomAmount()
+    SetGenerateLabyrinthMaxRoomSize()
+    SetGenerateLabyrinthMinLayers()
+    SetGenerateLabyrinthMinRoomAmount()
+    SetGenerateLabyrinthSizeX()
+    SetGenerateLabyrinthSizeY()
+    SetRemoveLabyrinthRoom()
+    Tracker : property<CExpedition>
+CMetaPropertyHighscoreTextSource*
+    GetHighscoreData()
+    GetHighscorePoints()
+    HighscoreData : property<CHighscoreData>
+    HighscorePoints : property<int>
+CMetaPropertyInfluenceTextSource*
+    BaseInfluence : property<int>
+    CharterInfluencePayback : property<int>
+    CultureInfluence : property<int>
+    EngineerInfluence : property<int>
+    GetBaseInfluence()
+    GetCategoryOfBuff()
+    GetCharterInfluencePayback()
+    GetCultureInfluence()
+    GetEngineerInfluence()
+    GetFreePoints()
+    GetFreeProgress()
+    GetFreeRemainingInfluence()
+    GetFreeTotalInfluence()
+    GetHaciendaInfluence()
+    GetInfluenceCategory()
+    GetInfluenceGainOnNextLevel()
+    GetMinInfluenceNeededToReachBuff()
+    GetMonumentEventInfluence()
+    GetPreviewDifferenceForDifficulty()
+    GetPreviewForDifficulty()
+    GetProfileLevelInfluence()
+    GetResidenceInfluence()
+    GetSpentInfluence()
+    GetSpentInfluencePerCategory()
+    GetUsedPoints()
+    HaciendaInfluence : property<int>
+    InfluenceGainOnNextLevel : property<int>
+    MonumentEventInfluence : property<int>
+    ProfileLevelInfluence : property<int>
+    ResidenceInfluence : property<int>
+CMetaPropertyKontorOwnerTextSource*
+    GetImperialKontor()
+    GetIsKontorSwitchCooldownFinished()
+    GetKontorSwitchCooldown()
+    ImperialKontor : property<CGameObject>
+    IsKontorSwitchCooldownFinished : property<bool>
+    KontorSwitchCooldown : property<rdtime>
+CMetaPropertyProfileCounterTextSource*
+    GetStats()
+    Stats : property<CCorporationStats>
+CMetaPropertyProfileTextSource*
+    AvatarPortrait : property<int>
+    AvatarPortraitIcon : property<rdsdk::CRDStringW>
+    CompanyLogoGUID : property<int>
+    CompanyName : property<rdsdk::CRDStringW>
+    GetAvatarPortrait()
+    GetAvatarPortraitIcon()
+    GetCompanyLogoGUID()
+    GetCompanyName()
+    GetLevel()
+    GetPopulationRequirementForCompanyLevel()
+    GetPopulationRequirementForNextLevel()
+    Level : property<int>
+    PopulationRequirementForNextLevel : property<int>
+    SetAndApplyCompanyColor()
+    SetAndApplyCompanyLogo()
+    SetAvatarPortrait()
+    SetCompanyName()
+    SetIncreaseLevel()
+    SetLevel()
+CMilitaryManagerTextSource*
+    ToggleDebugDraw()
+CModInfoTextSource*
+    GetIcon()
+    GetText()
+    Icon : property<rdsdk::CRDStringW>
+    Text : property<rdsdk::CRDStringW>
+CModManagerTextSource*
+    AuthenticateUserEmail()
+    ExecuteDebugCommand()
+    GetModName()
+    GetUpdateInfo : property<rdsdk::CRDString>
+    IsModInstalled()
+    IsModSubscribed()
+    ListMods()
+    RequestEmailAuthCode()
+CNewspaperArticleTextSource*
+    ArticleName : property<rdsdk::CRDStringW>
+    Context : property<CNewspaperContext>
+    GetArticleName()
+    GetContext()
+    GetGuid()
+    GetHeadline()
+    GetImage()
+    GetInfluenceCosts()
+    GetIsAnarchy()
+    GetIsFiller()
+    GetIsGameplay()
+    GetIsPropaganda()
+    GetIsUnlocked()
+    GetSubline()
+    Guid : property<int>
+    Headline : property<int>
+    Image : property<rdsdk::CRDStringW>
+    InfluenceCosts : property<int>
+    IsAnarchy : property<bool>
+    IsFiller : property<bool>
+    IsGameplay : property<bool>
+    IsPropaganda : property<bool>
+    IsUnlocked : property<bool>
+    Subline : property<int>
+CNewspaperContextTextSource*
+    GetObjectName()
+    GetOwner()
+    GetOwnerName()
+    GetParticipantName()
+    GetTownName()
+    ObjectName : property<rdsdk::CRDStringW>
+    Owner : property<int>
+    OwnerName : property<rdsdk::CRDStringW>
+    ParticipantName : property<rdsdk::CRDStringW>
+    TownName : property<rdsdk::CRDStringW>
+CNewspaperEffectDescTextSource*
+    EffectCategoryName : property<rdsdk::CRDStringW>
+    EffectDescription : property<rdsdk::CRDStringW>
+    EffectIcon : property<CAsset>
+    EffectName : property<rdsdk::CRDStringW>
+    EffectValue : property<int>
+    EffectValueAsConstructionTime : property<int>
+    EffectValueText : property<rdsdk::CRDStringW>
+    GetEffectCategoryName()
+    GetEffectDescription()
+    GetEffectIcon()
+    GetEffectName()
+    GetEffectValue()
+    GetEffectValueAsConstructionTime()
+    GetEffectValueText()
+CNewspaperManagerTextSource*
+    AddNewsArticle()
+    CreateNewspaper()
+    GetActiveEffectName()
+    GetActiveEffectValue()
+    GetActiveEffectValuePropagandaSensitive()
+    GetActiveEffectValueText()
+    GetFindArticle()
+    GetGetNewspaper()
+    GetHappinessImpactByPropaganda()
+    GetIsPartOfNewspaper()
+    GetRiotImpactByPropaganda()
+    GetSpecialEditionContext()
+    Publish()
+    ShowLatestNewspaperUI()
+    SpecialEditionContext : property<CNewspaperContext>
+CNewspaperTextSource*
+    EditTimer : property<rdtime>
+    GetArticle()
+    GetEditTimer()
+    GetIsPartOfNewspaper()
+    GetIsPublished()
+    GetVolume()
+    IsPublished : property<bool>
+    Volume : property<int>
+CNotRenovatableContextTextSource*
+    GetInfectionProximity()
+    GetIslandUnderAttack()
+    GetLocked()
+    GetMaterialMissing()
+    GetUnderAttack()
+    InfectionProximity : property<bool>
+    IslandUnderAttack : property<bool>
+    Locked : property<bool>
+    MaterialMissing : property<bool>
+    UnderAttack : property<bool>
+CNotUpgradableContextTextSource*
+    AmountFloat : property<float>
+    AmountInt : property<int>
+    CityUnderAttack : property<bool>
+    Context : property<int>
+    GetAmountFloat()
+    GetAmountInt()
+    GetCityUnderAttack()
+    GetContext()
+    GetHasNoUpgrade()
+    GetInfectionProximity()
+    GetMaterialMissing()
+    GetNeedLocked()
+    GetPopulationInsufficient()
+    GetSatisfactionInsufficient()
+    GetTargetLocked()
+    HasNoUpgrade : property<bool>
+    InfectionProximity : property<bool>
+    MaterialMissing : property<bool>
+    NeedLocked : property<bool>
+    PopulationInsufficient : property<bool>
+    SatisfactionInsufficient : property<bool>
+    TargetLocked : property<bool>
+CNotificationManagerTextSource*
+    Current : property<INotification>
+    GetByID()
+    GetCurrent()
+    JumpToLastNotification()
+    SetPlayTime()
+CNotificationTypeCharacterTextSource*
+    CharacterGUID : property<int>
+    GetCharacterGUID()
+    GetQuestID()
+    GetValue()
+    QuestID : property<QuestID>
+COnlineManagerTextSource*
+    AcceptInvite()
+    AnimatedEllipsis : property<rdsdk::CRDString>
+    CancelJoin()
+    DeclineInvite()
+    FirstPartyAvailability : property<bool>
+    FirstPartySignedIn : property<bool>
+    GetAnimatedEllipsis()
+    GetFirstPartyAvailability()
+    GetFirstPartySignedIn()
+    GetFormerUsername()
+    GetInternetAvailability()
+    GetInternetErrorCode()
+    GetInternetErrorText()
+    GetLastError()
+    GetLastInviter()
+    GetLastLeftPlayer()
+    GetLastSwapRequester()
+    GetMatchMakingAvailability()
+    GetNATType()
+    GetPing()
+    GetPlayerColor()
+    GetPlayerName()
+    GetPlayerTeam()
+    GetPunchAvailability()
+    GetPunchErrorCode()
+    GetPunchErrorText()
+    GetRendezVousErrorCode()
+    GetRendezVousErrorText()
+    GetRoutingAvailability()
+    GetRoutingErrorCode()
+    GetRoutingErrorText()
+    GetStormAvailability()
+    GetStormErrorCode()
+    GetStormErrorText()
+    GetUbiservicesAvailability()
+    GetUbiservicesErrorCode()
+    GetUbiservicesErrorText()
+    GetUsername()
+    GetVoiceChat()
+    InternetAvailability : property<bool>
+    InternetErrorCode : property<rdsdk::CRDString>
+    InternetErrorText : property<int>
+    LastError : property<rdsdk::CRDString>
+    LastInviter : property<rdsdk::CRDString>
+    LastLeftPlayer : property<rdsdk::CRDString>
+    LastSwapRequester : property<rdsdk::CRDString>
+    MatchMakingAvailability : property<bool>
+    NATType : property<rdsdk::CRDString>
+    Ping : property<int>
+    PunchAvailability : property<bool>
+    PunchErrorCode : property<rdsdk::CRDString>
+    PunchErrorText : property<int>
+    RendezVousErrorCode : property<rdsdk::CRDString>
+    RendezVousErrorText : property<int>
+    RoutingAvailability : property<bool>
+    RoutingErrorCode : property<rdsdk::CRDString>
+    RoutingErrorText : property<int>
+    SetLoadMPSession()
+    StormAvailability : property<bool>
+    StormErrorCode : property<rdsdk::CRDString>
+    StormErrorText : property<int>
+    UbiservicesAvailability : property<bool>
+    UbiservicesErrorCode : property<rdsdk::CRDString>
+    UbiservicesErrorText : property<int>
+    VoiceChat : property<CVoiceChat>
+COptionsManagerTextSource*
+    AlternativeGrassColorMode : property<bool>
+    AntiAlias : property<int>
+    AudioLanguage : property<int>
+    AudioLanguageName : property<rdsdk::CRDStringW>
+    AudioNotificationSubtitleVisibility : property<bool>
+    AutoBlueprintEnabled : property<bool>
+    AutoSaveInterval : property<int>
+    AutoSaveLimit : property<int>
+    BuildGridEnabled : property<bool>
+    BuildModeDragTypeDefault : property<int>
+    BuildModeDragTypeFields : property<int>
+    BuildModeDragTypeStreet : property<int>
+    CameraAutoFastMoveAccelerationDelay : property<float>
+    CameraAutoFastMoveAccelerationDelayValue : property<float>
+    CameraAutoFastMoveAccelerationDuration : property<float>
+    CameraAutoFastMoveAccelerationDurationValue : property<float>
+    CameraAutoFastMoveEnabled : property<bool>
+    CameraBuildModePanSpeedMultiplier : property<float>
+    CameraBuildModePanSpeedMultiplierValue : property<float>
+    CameraDragSensitivity : property<float>
+    CameraDragSensitivityDisplayValue : property<float>
+    CameraKeyboardSensitivity : property<float>
+    CameraKeyboardSensitivityDisplayValue : property<float>
+    CameraModifierToggleEnabled : property<bool>
+    CameraScrollSensitivity : property<float>
+    CameraScrollSensitivityDisplayValue : property<float>
+    CombatMusicDisabled : property<bool>
+    CommandInUse : property<rdsdk::CRDStringW>
+    ConstructionHighlightEnabled : property<bool>
+    ControllerCameraFastMoveSpeedMultiplier : property<float>
+    ControllerCameraFastMoveSpeedMultiplierValue : property<float>
+    ControllerCameraPanSpeedMultiplier : property<float>
+    ControllerCameraPanSpeedMultiplierValue : property<float>
+    ControllerCameraRotateSpeedMultiplier : property<float>
+    ControllerCameraRotateSpeedMultiplierValue : property<float>
+    ControllerCameraZoomSpeedMultiplier : property<float>
+    ControllerCameraZoomSpeedMultiplierValue : property<float>
+    ControllerInnerDeadzoneLeft : property<float>
+    ControllerInnerDeadzoneLeftValue : property<float>
+    ControllerInnerDeadzoneRight : property<float>
+    ControllerInnerDeadzoneRightValue : property<float>
+    ControllerInvertAxisFpsX : property<bool>
+    ControllerInvertAxisFpsY : property<bool>
+    ControllerInvertAxisMoveX : property<bool>
+    ControllerInvertAxisMoveY : property<bool>
+    ControllerInvertAxisPanX : property<bool>
+    ControllerInvertAxisPanY : property<bool>
+    ControllerInvertAxisRotate : property<bool>
+    ControllerInvertAxisTilt : property<bool>
+    ControllerInvertAxisZoom : property<bool>
+    ControllerLongPressDuration : property<float>
+    ControllerLongPressDurationText : property<rdsdk::CRDStringW>
+    ControllerLongPressDurationValue : property<float>
+    ControllerOuterDeadzoneLeft : property<float>
+    ControllerOuterDeadzoneLeftValue : property<float>
+    ControllerOuterDeadzoneRight : property<float>
+    ControllerOuterDeadzoneRightValue : property<float>
+    ControllerShortPressDuration : property<float>
+    ControllerShortPressDurationText : property<rdsdk::CRDStringW>
+    ControllerShortPressDurationValue : property<float>
+    ControllerTriggerSensitivity : property<float>
+    ControllerTriggerSensitivityValue : property<float>
+    ControllerVibrationIntensity : property<float>
+    CoopPingBubbleEnabled : property<bool>
+    DiplomacyFilterEnabled : property<bool>
+    DirectX : property<int>
+    EdgeScrollingEnabled : property<bool>
+    EnableAdvancedButtonMapping : property<bool>
+    EnableElectricityPoles : property<bool>
+    EnableSelectionWheelStickySelection : property<bool>
+    EnableStampFeature : property<bool>
+    ExpeditionFilterEnabled : property<bool>
+    ExtendedCameraDistanceEnabled : property<bool>
+    Feedback : property<int>
+    FixSunPosition : property<bool>
+    FreeCameraEnabled : property<bool>
+    Gamma : property<float>
+    GetAlternativeGrassColorMode()
+    GetAntiAlias()
+    GetAudioLanguage()
+    GetAudioLanguageName()
+    GetAudioNotificationSubtitleVisibility()
+    GetAutoBlueprintEnabled()
+    GetAutoSaveInterval()
+    GetAutoSaveLimit()
+    GetBuildGridEnabled()
+    GetBuildModeDragTypeDefault()
+    GetBuildModeDragTypeFields()
+    GetBuildModeDragTypeStreet()
+    GetCameraAutoFastMoveAccelerationDelay()
+    GetCameraAutoFastMoveAccelerationDelayValue()
+    GetCameraAutoFastMoveAccelerationDuration()
+    GetCameraAutoFastMoveAccelerationDurationValue()
+    GetCameraAutoFastMoveEnabled()
+    GetCameraBuildModePanSpeedMultiplier()
+    GetCameraBuildModePanSpeedMultiplierValue()
+    GetCameraDragSensitivity()
+    GetCameraDragSensitivityDisplayValue()
+    GetCameraKeyboardSensitivity()
+    GetCameraKeyboardSensitivityDisplayValue()
+    GetCameraModifierToggleEnabled()
+    GetCameraScrollSensitivity()
+    GetCameraScrollSensitivityDisplayValue()
+    GetCombatMusicDisabled()
+    GetCommandInUse()
+    GetConstructionHighlightEnabled()
+    GetControllerCameraFastMoveSpeedMultiplier()
+    GetControllerCameraFastMoveSpeedMultiplierValue()
+    GetControllerCameraPanSpeedMultiplier()
+    GetControllerCameraPanSpeedMultiplierValue()
+    GetControllerCameraRotateSpeedMultiplier()
+    GetControllerCameraRotateSpeedMultiplierValue()
+    GetControllerCameraZoomSpeedMultiplier()
+    GetControllerCameraZoomSpeedMultiplierValue()
+    GetControllerInnerDeadzoneLeft()
+    GetControllerInnerDeadzoneLeftValue()
+    GetControllerInnerDeadzoneRight()
+    GetControllerInnerDeadzoneRightValue()
+    GetControllerInvertAxisFpsX()
+    GetControllerInvertAxisFpsY()
+    GetControllerInvertAxisMoveX()
+    GetControllerInvertAxisMoveY()
+    GetControllerInvertAxisPanX()
+    GetControllerInvertAxisPanY()
+    GetControllerInvertAxisRotate()
+    GetControllerInvertAxisTilt()
+    GetControllerInvertAxisZoom()
+    GetControllerLongPressDuration()
+    GetControllerLongPressDurationText()
+    GetControllerLongPressDurationValue()
+    GetControllerOuterDeadzoneLeft()
+    GetControllerOuterDeadzoneLeftValue()
+    GetControllerOuterDeadzoneRight()
+    GetControllerOuterDeadzoneRightValue()
+    GetControllerShortPressDuration()
+    GetControllerShortPressDurationText()
+    GetControllerShortPressDurationValue()
+    GetControllerTriggerSensitivity()
+    GetControllerTriggerSensitivityValue()
+    GetControllerVibrationIntensity()
+    GetCoopPingBubbleEnabled()
+    GetDiplomacyFilterEnabled()
+    GetDirectX()
+    GetEdgeScrollingEnabled()
+    GetEnableAdvancedButtonMapping()
+    GetEnableElectricityPoles()
+    GetEnableSelectionWheelStickySelection()
+    GetEnableStampFeature()
+    GetExpeditionFilterEnabled()
+    GetExtendedCameraDistanceEnabled()
+    GetFeedback()
+    GetFixSunPosition()
+    GetFreeCameraEnabled()
+    GetGamma()
+    GetGraphicAdapter()
+    GetGraphicsQuality()
+    GetHighContrastEnabled()
+    GetIncidentMusicDisabled()
+    GetInfolayerEnabled()
+    GetIrrigationPlacementModeEnabled()
+    GetIsAsianLanguageInUse()
+    GetIsMinimapRotationEnabled()
+    GetIsMinimapUseIslandData()
+    GetLargeSubtitlesEnabled()
+    GetLighting()
+    GetMasterVolume()
+    GetMusicVolume()
+    GetNewspaperFilterEnabled()
+    GetObject()
+    GetOptionsConfirmPopupTime()
+    GetPosteffects()
+    GetProductionFlyoutsDisabled()
+    GetRadialMenuMaxEntries()
+    GetResolution()
+    GetRightclickMenuEnabled()
+    GetRomanLettersOnlyEnabled()
+    GetSFXVolume()
+    GetSansSerifOnlyEnabled()
+    GetSetSailButtonEnabled()
+    GetShader()
+    GetShadow()
+    GetShipSelectionToggleEnabled()
+    GetShortcutInUse()
+    GetSolidTextBackgroundsEnabled()
+    GetSubtitleBackgroundOpacity()
+    GetSubtitlesEnabled()
+    GetSwapAnalogSticks()
+    GetSwapTriggerAndShoulderButtons()
+    GetTerrain()
+    GetTextLanguage()
+    GetTextLanguageName()
+    GetTextSize()
+    GetTexture()
+    GetTransparentChatEnabled()
+    GetTutorialEnabled()
+    GetUIVolume()
+    GetUpgradeInfolayerEnabled()
+    GetUpscaling()
+    GetVSync()
+    GetViewDistance()
+    GetVisitorAutoAcceptEnabled()
+    GetVoiceVolume()
+    GetWater()
+    GetWindowMode()
+    GraphicAdapter : property<int>
+    GraphicsQuality : property<int>
+    HighContrastEnabled : property<bool>
+    IncidentMusicDisabled : property<bool>
+    InfolayerEnabled : property<bool>
+    IrrigationPlacementModeEnabled : property<bool>
+    IsAsianLanguageInUse : property<bool>
+    IsMinimapRotationEnabled : property<bool>
+    IsMinimapUseIslandData : property<bool>
+    LargeSubtitlesEnabled : property<bool>
+    Lighting : property<int>
+    MasterVolume : property<float>
+    MusicVolume : property<float>
+    NewspaperFilterEnabled : property<bool>
+    Object : property<int>
+    OnButtonRemappingElementEvent()
+    OnLanguageConsoleButtonEvent()
+    OptionsConfirmPopupTime : property<int>
+    Posteffects : property<int>
+    ProductionFlyoutsDisabled : property<bool>
+    RadialMenuMaxEntries : property<int>
+    Resolution : property<int>
+    RightclickMenuEnabled : property<bool>
+    RomanLettersOnlyEnabled : property<bool>
+    SFXVolume : property<float>
+    SansSerifOnlyEnabled : property<bool>
+    SetAlternativeGrassColorMode()
+    SetAntiAlias()
+    SetAudioLanguage()
+    SetAudioNotificationSubtitleVisibility()
+    SetAutoBlueprintEnabled()
+    SetAutoSaveInterval()
+    SetAutoSaveLimit()
+    SetBuildGridEnabled()
+    SetBuildModeDragTypeDefault()
+    SetBuildModeDragTypeFields()
+    SetBuildModeDragTypeStreet()
+    SetCameraAutoFastMoveAccelerationDelay()
+    SetCameraAutoFastMoveAccelerationDuration()
+    SetCameraAutoFastMoveEnabled()
+    SetCameraBuildModePanSpeedMultiplier()
+    SetCameraDragSensitivity()
+    SetCameraKeyboardSensitivity()
+    SetCameraModifierToggleEnabled()
+    SetCameraScrollSensitivity()
+    SetCombatMusicDisabled()
+    SetConstructionHighlightEnabled()
+    SetControllerCameraFastMoveSpeedMultiplier()
+    SetControllerCameraPanSpeedMultiplier()
+    SetControllerCameraRotateSpeedMultiplier()
+    SetControllerCameraZoomSpeedMultiplier()
+    SetControllerInnerDeadzoneLeft()
+    SetControllerInnerDeadzoneRight()
+    SetControllerInvertAxisFpsX()
+    SetControllerInvertAxisFpsY()
+    SetControllerInvertAxisMoveX()
+    SetControllerInvertAxisMoveY()
+    SetControllerInvertAxisPanX()
+    SetControllerInvertAxisPanY()
+    SetControllerInvertAxisRotate()
+    SetControllerInvertAxisTilt()
+    SetControllerInvertAxisZoom()
+    SetControllerLongPressDuration()
+    SetControllerOuterDeadzoneLeft()
+    SetControllerOuterDeadzoneRight()
+    SetControllerShortPressDuration()
+    SetControllerTriggerSensitivity()
+    SetControllerVibrationIntensity()
+    SetCoopPingBubbleEnabled()
+    SetDiplomacyFilterEnabled()
+    SetDirectX()
+    SetEdgeScrollingEnabled()
+    SetEnableAdvancedButtonMapping()
+    SetEnableElectricityPoles()
+    SetEnableSelectionWheelStickySelection()
+    SetEnableStampFeature()
+    SetExpeditionFilterEnabled()
+    SetExtendedCameraDistanceEnabled()
+    SetFeedback()
+    SetFixSunPosition()
+    SetForceAlternativeGrassColorMode()
+    SetFreeCameraEnabled()
+    SetGamma()
+    SetGraphicAdapter()
+    SetGraphicsQuality()
+    SetHighContrastEnabled()
+    SetIncidentMusicDisabled()
+    SetInfolayerEnabled()
+    SetIrrigationPlacementModeEnabled()
+    SetIsMinimapRotationEnabled()
+    SetIsMinimapUseIslandData()
+    SetLargeSubtitlesEnabled()
+    SetLighting()
+    SetMasterVolume()
+    SetMusicVolume()
+    SetNewspaperFilterEnabled()
+    SetObject()
+    SetPosteffects()
+    SetProductionFlyoutsDisabled()
+    SetRadialMenuMaxEntries()
+    SetResolution()
+    SetRightclickMenuEnabled()
+    SetRomanLettersOnlyEnabled()
+    SetSFXVolume()
+    SetSailButtonEnabled : property<bool>
+    SetSansSerifOnlyEnabled()
+    SetSetSailButtonEnabled()
+    SetShader()
+    SetShadow()
+    SetShipSelectionToggleEnabled()
+    SetSolidTextBackgroundsEnabled()
+    SetSubtitleBackgroundOpacity()
+    SetSubtitlesEnabled()
+    SetSwapAnalogSticks()
+    SetSwapTriggerAndShoulderButtons()
+    SetTerrain()
+    SetTextLanguage()
+    SetTextSize()
+    SetTexture()
+    SetToggleFullscreen()
+    SetTransparentChatEnabled()
+    SetTutorialEnabled()
+    SetUIVolume()
+    SetUpgradeInfolayerEnabled()
+    SetUpscaling()
+    SetVSync()
+    SetViewDistance()
+    SetVisitorAutoAcceptEnabled()
+    SetVoiceVolume()
+    SetWater()
+    SetWindowMode()
+    Shader : property<int>
+    Shadow : property<int>
+    ShipSelectionToggleEnabled : property<bool>
+    ShortcutInUse : property<rdsdk::CRDStringW>
+    SolidTextBackgroundsEnabled : property<bool>
+    SubtitleBackgroundOpacity : property<float>
+    SubtitlesEnabled : property<bool>
+    SwapAnalogSticks : property<bool>
+    SwapTriggerAndShoulderButtons : property<bool>
+    Terrain : property<int>
+    TextLanguage : property<int>
+    TextLanguageName : property<rdsdk::CRDStringW>
+    TextSize : property<int>
+    Texture : property<int>
+    TransparentChatEnabled : property<bool>
+    TutorialEnabled : property<bool>
+    UIVolume : property<float>
+    UpgradeInfolayerEnabled : property<bool>
+    Upscaling : property<int>
+    VSync : property<bool>
+    ViewDistance : property<int>
+    VisitorAutoAcceptEnabled : property<bool>
+    VoiceVolume : property<float>
+    Water : property<int>
+    WindowMode : property<int>
+COverlayDebugPalaceTextSource*
+    AddHighlight()
+    RemoveHighlight()
+    ToggleSubtleOutline()
+CPalaceDecreeAssetTextSource*
+    GetIsLockedByMonumentEventForSelectedObject()
+    GetIsUnlocked()
+    GetRequiredAttractiveness()
+    IsLockedByMonumentEventForSelectedObject : property<bool>
+    IsUnlocked : property<bool>
+    RequiredAttractiveness : property<int>
+CParticipantManagerTextSource*
+    CeaseFireDuration : property<rdtime>
+    CheatAlliance()
+    CheatCounterProposal()
+    CheatCreateParticipant_IfNecessary()
+    CheatDiplomacyTime()
+    CheatLetSelectedAIEnterNewSession()
+    CheatTotalAlliances()
+    CheatTotalTrade()
+    CheatTotalWar()
+    Current : property<CMetaGameObject>
+    DiplomacyBaseUserIsCurrent : property<bool>
+    GetAllianceSuccess()
+    GetCanAcceptCounterProposal()
+    GetCanIgnoreCounterProposal()
+    GetCeaseFireDuration()
+    GetCeasefireSuccess()
+    GetCheckDiplomacyState()
+    GetCheckDiplomacyStateTo()
+    GetCurrent()
+    GetCurrentParticipantID : property<int>
+    GetDiplomacyBaseUserIsCurrent()
+    GetDoesNeedWar()
+    GetFlatterSuccess()
+    GetGetCurrentParticipantID()
+    GetGiftGenerousSuccess()
+    GetGiftOrdinarySuccess()
+    GetGiftSmallSize()
+    GetGiftSmallSuccess()
+    GetInsultSuccess()
+    GetIsCounterProposal()
+    GetNonAttack()
+    GetNonAttackDuration()
+    GetParticipant()
+    GetParticipantLogo()
+    GetParticipantName()
+    GetParticipantReputation()
+    GetParticipantReputationTo()
+    GetPeaceSuccess()
+    GetRemainingCeaseFireDuration()
+    GetRemainingCeaseFireDurationTo()
+    GetRemainingNonAttackDuration()
+    GetRemainingNonAttackDurationTo()
+    GetRequestAllianceDebuffActive()
+    GetRequestCeaseFireDebuffActive()
+    GetRequestNonAttackDebuffActive()
+    GetRequestPeaceDebuffActive()
+    GetRequestTradeRightsDebuffActive()
+    GetSupportFleetSuccess()
+    GetTopLevelDiplomacyState()
+    GetTopLevelDiplomacyStateTo()
+    GetTradeRightsSuccess()
+    NonAttackDuration : property<rdtime>
+    SetAcceptCounterProposal()
+    SetCancelAlliance()
+    SetCancelDoubleProtection()
+    SetChangeParticipantReputationTo()
+    SetCloseBorders()
+    SetCurrentParticipant()
+    SetCurrentParticipantFromSelection()
+    SetDeclareWar()
+    SetIgnoreCounterProposal()
+    SetOpenCounterProposal()
+    SetRemoveParticipant()
+CPassiveTradeControllerTextSource*
+    GetBuyPrice()
+    GetDetailBuyPrice()
+    GetDetailSellPrice()
+    GetHasOffer()
+    GetMinimumStock()
+    GetOffer()
+    GetSellPrice()
+CPassiveTradeOfferTextSource*
+    GetIsBuyOnly()
+    GetIsBuyOrSell()
+    GetIsPreferedGood()
+    GetIsSellOnly()
+    IsBuyOnly : property<bool>
+    IsBuyOrSell : property<bool>
+    IsPreferedGood : property<bool>
+    IsSellOnly : property<bool>
+CPathManagerTextSource*
+    SetDebugCommand()
+    SetDebugLayer()
+    SetQuickBalanceParam()
+    ToggleDebugOption()
+CPauseManagerTextSource*
+    DecreaseGameSpeed()
+    GetIsPaused()
+    IncreaseGameSpeed()
+    IsPaused : property<bool>
+    SetContinued()
+    SetFastForward()
+    SetPaused()
+    SetPausedInMenu()
+    SetPlayed()
+    SetSlowdown()
+    SetTripleFastForward()
+    Toggle()
+CPopulationAssetTextSource*
+    GetGuid()
+    GetIcon()
+    GetText()
+    GetWorkforce()
+    Guid : property<int>
+    Icon : property<rdsdk::CRDStringW>
+    Text : property<rdsdk::CRDStringW>
+    Workforce : property<CAsset>
+CPopulationStatisticsTextSource*
+    GetHappiness()
+CProductAmountTextSource*
+    Amount : property<int>
+    GetAmount()
+    GetProduct()
+    Product : property<CAsset>
+CProductAssetTextSource*
+    AllowedInCurrentRegion : property<bool>
+    Amount : property<int>
+    Available : property<bool>
+    AvailableAmount : property<float>
+    CanBeProducedInCurrentRegion : property<bool>
+    DoesBusNeedCheckAttractivity : property<bool>
+    GetAllowedInCurrentRegion()
+    GetAllowedInRegion()
+    GetAmount()
+    GetAvailable()
+    GetAvailableAmount()
+    GetCanBeProducedInCurrentRegion()
+    GetCanBeProducedInRegion()
+    GetDoesBusNeedCheckAttractivity()
+    GetGuid()
+    GetIcon()
+    GetIsAbstract()
+    GetIsDeltaOnly()
+    GetIsValid()
+    GetIsWorkforce()
+    GetText()
+    Guid : property<int>
+    Icon : property<rdsdk::CRDStringW>
+    IsAbstract : property<bool>
+    IsDeltaOnly : property<bool>
+    IsValid : property<bool>
+    IsWorkforce : property<bool>
+    Text : property<rdsdk::CRDStringW>
+CProductionStatisticsTextSource*
+    GetPerfectProductConsumption()
+    GetPerfectProductGeneration()
+    GetProductConsumption()
+    GetProductDelta()
+    GetProductGeneration()
+CPropertyAttackableTextSource*
+    CheatRemainingEffectTime()
+    CurHitPoints : property<short>
+    GetCurHitPoints()
+    GetIsPartOfActiveStatusEffectChain()
+    GetIsUnderAttack()
+    GetIsWhiteFlagActive()
+    GetMaxHitPoints()
+    GetRemainingStatusEffectDuration()
+    GetStatusEffectChainStage()
+    GetStatusEffectChainStageCount()
+    IsUnderAttack : property<bool>
+    IsWhiteFlagActive : property<bool>
+    MaxHitPoints : property<short>
+    SetAddDamagePercent()
+    SetDebugInvincible()
+CPropertyAttackerTextSource*
+    BaseDamage : property<int>
+    DPS : property<float>
+    Damage : property<int>
+    GetBaseDamage()
+    GetDPS()
+    GetDamage()
+    GetNewspaperFireRateIncrease()
+    GetReloadTime()
+    NewspaperFireRateIncrease : property<float>
+    ReloadTime : property<float>
+CPropertyBombarderTextSource*
+    CancelArming()
+    CancelBombardement()
+    GetShaftCount()
+    SetArmed()
+    SetBarrageSize()
+    ShaftCount : property<int>
+    StartArming()
+    StartTargetMode()
+    ToggleConsumption()
+CPropertyBuildingModuleTextSource*
+    GetIsCulturalModule()
+    IsCulturalModule : property<bool>
+CPropertyBuildingTextSource*
+    GetHasUpgrade()
+    HasUpgrade : property<bool>
+CPropertyBusStopTextSource*
+    GetBusNeedDistanceSatisfaction()
+    GetIsBusNeedSatisfactionReduced()
+    GetNeedSaturation()
+CPropertyCollectableTextSource*
+    CanBeCollected : property<bool>
+    CanBeDropped : property<bool>
+    GetCanBeCollected()
+    GetCanBeDropped()
+    GetIsTargetStorageFull()
+    GetIsTargetStoragePartiallyFull()
+    IsTargetStorageFull : property<bool>
+    IsTargetStoragePartiallyFull : property<bool>
+CPropertyCommandQueueTextSource*
+    GetHasExpeditionAssignment()
+    GetHasPatrolAssignment()
+    GetHasTradeRouteAssignment()
+    GetUI_HasLostTarget()
+    GetUI_IsBombarding()
+    GetUI_IsChosenOrOutOnExpedition()
+    GetUI_IsEscorting()
+    GetUI_IsHoldingQuestObject()
+    GetUI_IsInATradeRoute()
+    GetUI_IsInCombat()
+    GetUI_IsLeavingTheSession()
+    GetUI_IsMoving()
+    GetUI_IsNonMoving()
+    GetUI_IsPatrolling()
+    HasExpeditionAssignment : property<bool>
+    HasPatrolAssignment : property<bool>
+    HasTradeRouteAssignment : property<bool>
+    UI_HasLostTarget : property<bool>
+    UI_IsBombarding : property<bool>
+    UI_IsChosenOrOutOnExpedition : property<bool>
+    UI_IsEscorting : property<bool>
+    UI_IsHoldingQuestObject : property<bool>
+    UI_IsInATradeRoute : property<bool>
+    UI_IsInCombat : property<bool>
+    UI_IsLeavingTheSession : property<bool>
+    UI_IsMoving : property<bool>
+    UI_IsNonMoving : property<bool>
+    UI_IsPatrolling : property<bool>
+CPropertyConstructionAITextSource*
+    GrantSettlePermissionNet()
+CPropertyCultureTextSource*
+    Attractiveness : property<int>
+    AttractivenessIncludingModules : property<int>
+    AttractivenessModules : property<int>
+    GetAttractiveness()
+    GetAttractivenessIncludingModules()
+    GetAttractivenessModules()
+CPropertyDelayedConstructionTextSource*
+    GetRemainingConstructionTime()
+    RemainingConstructionTime : property<rdtime>
+    SetCheatReady()
+CPropertyDistributionTextSource*
+    GetDistributionAmount()
+CPropertyDocklandTextSource*
+    GetLoadingSpeedBoost()
+    GetModuleStorageBonus()
+    LoadingSpeedBoost : property<float>
+    ModuleStorageBonus : property<int>
+CPropertyDyingTextSource*
+    GetPropertyID()
+    PropertyID : property<int>
+CPropertyEcoSystemProviderTextSource*
+    CurrentDelta : property<float>
+    GetCurrentDelta()
+    GetMaxMonoCulture()
+    GetNegativeMonoCulture()
+    GetPositiveMonoCulture()
+    MaxMonoCulture : property<int>
+    NegativeMonoCulture : property<float>
+    PositiveMonoCulture : property<float>
+CPropertyElectrifiableTextSource*
+    BoostFactor : property<float>
+    GetBoostFactor()
+    GetIsElectrified()
+    IsElectrified : property<bool>
+CPropertyFactory7TextSource*
+    CurrentProductivity : property<float>
+    CycleTime : property<rdtime>
+    FillStorage : property<bool>
+    FullOutputStorage : property<bool>
+    GetCurrentProductivity()
+    GetCycleTime()
+    GetEconomyModifier()
+    GetFillStorage()
+    GetFullOutputStorage()
+    GetHasNeededFertility()
+    GetNeededFertility()
+    GetNeedsAFertility()
+    GetNewspaperProductivityByArmamentEffect()
+    GetNewspaperProductivityByProductivityEffect()
+    GetNewspaperProductivityIncrease()
+    GetNoWarehouseInRange()
+    GetPostboxProductivity()
+    GetPostboxResidents()
+    GetProductivity()
+    GetProductivityBase()
+    GetProductivityBoostPotential()
+    GetProductivityFarmFieldBoost()
+    GetProductivityUpgrade()
+    GetProgress()
+    GetRelativeCycleTime()
+    GetTeleportsProducedGoodsDirectlyIntoAreaStorage()
+    HasNeededFertility : property<bool>
+    NeededFertility : property<CAsset>
+    NeedsAFertility : property<bool>
+    NewspaperProductivityByArmamentEffect : property<float>
+    NewspaperProductivityByProductivityEffect : property<float>
+    NewspaperProductivityIncrease : property<float>
+    NoWarehouseInRange : property<bool>
+    PostboxProductivity : property<float>
+    PostboxResidents : property<int>
+    Productivity : property<float>
+    ProductivityBase : property<float>
+    ProductivityBoostPotential : property<float>
+    ProductivityFarmFieldBoost : property<float>
+    ProductivityUpgrade : property<float>
+    Progress : property<float>
+    RelativeCycleTime : property<rdtime>
+    TeleportsProducedGoodsDirectlyIntoAreaStorage : property<bool>
+    ToggleCheatFertility()
+CPropertyFloorStackOwnerTextSource*
+    SetChangeFloorSize()
+CPropertyFreeAreaProductivityTextSource*
+    GetNeededTreeCount()
+    GetProductivity()
+    GetTreeCount()
+    NeededTreeCount : property<int>
+    Productivity : property<float>
+    SetCheatReady()
+    SetToggleGridDebugDraw()
+    TreeCount : property<int>
+CPropertyHaciendaTextSource*
+    GetIsPolicyUnlocked()
+    GetNextRadiusRequirement()
+    GetRequiredAttractivenessForPolicy()
+    NextRadiusRequirement : property<int>
+CPropertyIncidentInfectableTextSource*
+    ArcticIllnessInfectionChance : property<CIncidentChances>
+    ExplosionInfectionChance : property<CIncidentChances>
+    FireInfectionChance : property<CIncidentChances>
+    GetArcticIllnessInfectionChance()
+    GetExplosionInfectionChance()
+    GetFireInfectionChance()
+    GetIllnessInfectionChance()
+    GetIsGettingHealed()
+    GetIsInfected()
+    GetRiotInfectionChance()
+    IllnessInfectionChance : property<CIncidentChances>
+    IsGettingHealed : property<bool>
+    IsInfected : property<bool>
+    ResetProtection()
+    RiotInfectionChance : property<CIncidentChances>
+CPropertyIncidentResolverTextSource*
+    ActionAdditionalUnitAmount : property<int>
+    ActionCooldown : property<rdtime>
+    ActionMaxAdditionalUnitAmount : property<int>
+    ActionNewspaperHappinessBonus : property<float>
+    ActionUpgradeHappinessBonus : property<float>
+    CanSendSpecialForces : property<bool>
+    ClearSpecialActionCooldown()
+    DoesAnybodyNearbyNeedHelp : property<bool>
+    GetActionAdditionalUnitAmount()
+    GetActionCooldown()
+    GetActionMaxAdditionalUnitAmount()
+    GetActionNewspaperHappinessBonus()
+    GetActionUpgradeHappinessBonus()
+    GetCanSendSpecialForces()
+    GetDoesAnybodyNearbyNeedHelp()
+    GetInfectionChance()
+    GetInfectionChanceArcticIllness()
+    GetInfectionChanceFire()
+    GetInfectionChanceIllness()
+    GetInfectionChanceRiot()
+    GetIsActionOnCooldown()
+    GetIsArcticIllnessInstitution()
+    GetIsFireInstitution()
+    GetIsIllnessInstitution()
+    GetIsIncidentNearby()
+    GetIsPotentialAvailableSpecialUnitIndex()
+    GetIsRiotInstitution()
+    GetIsSpecialActionActive()
+    GetRemainingActionCooldown()
+    GetResolverHappinessThreshold()
+    GetResolverPopulationThreshold()
+    GetSpecialUnitAsset()
+    GetStandardUnitAsset()
+    InfectionChance : property<float>
+    InfectionChanceArcticIllness : property<float>
+    InfectionChanceFire : property<float>
+    InfectionChanceIllness : property<float>
+    InfectionChanceRiot : property<float>
+    IsActionOnCooldown : property<bool>
+    IsArcticIllnessInstitution : property<bool>
+    IsFireInstitution : property<bool>
+    IsIllnessInstitution : property<bool>
+    IsIncidentNearby : property<bool>
+    IsRiotInstitution : property<bool>
+    IsSpecialActionActive : property<bool>
+    RemainingActionCooldown : property<rdtime>
+    SpecialUnitAsset : property<CAsset>
+    StandardUnitAsset : property<CAsset>
+CPropertyInfluenceSourceTextSource*
+    GetProvidedInfluence()
+    ProvidedInfluence : property<int>
+CPropertyIrrigationSourceTextSource*
+    BaseCapacity : property<int>
+    CurentCapacity : property<int>
+    CurrentDynamicCapacity : property<int>
+    GetBaseCapacity()
+    GetCurentCapacity()
+    GetCurrentDynamicCapacity()
+    GetMaxDynamicCapacity()
+    MaxDynamicCapacity : property<int>
+CPropertyItemContainerTextSource*
+    CanEquipItems : property<bool>
+    DraggedItemAlreadyEquipped : property<bool>
+    DraggedItemAlreadyExclusive : property<bool>
+    GetCanEquipItems()
+    GetDraggedItemAlreadyEquipped()
+    GetDraggedItemAlreadyExclusive()
+    GetInteractingAreaID()
+    GetItemAlreadyEquipped()
+    GetItemAlreadyExclusive()
+    GetStackLimit()
+    InteractingAreaID : property<AreaID>
+    SetAcceptGeneratedItem()
+    SetCheatItemInSlot()
+    SetCheatItemInSocket()
+    SetClearSlot()
+    SetDenyGeneratedItem()
+    SetEquipSlot()
+    SetResetSocketState()
+    SetUnequipSocket()
+    StackLimit : property<int>
+CPropertyItemCrafterTextSource*
+    GetCraftingCosts()
+CPropertyLifetimeTextSource*
+    GetRemainingTime()
+    RemainingTime : property<rdtime>
+CPropertyLoadingPierTextSource*
+    GetTonsPerSec()
+    TonsPerSec : property<float>
+CPropertyMaintenanceTextSource*
+    DeltaInputSaturation : property<float>
+    GetDeltaInputSaturation()
+    GetIsAdditionalWorkforceFullySatisfied()
+    GetMaintenanceCost()
+    GetStaticMaintenanceCost()
+    IsAdditionalWorkforceFullySatisfied : property<bool>
+    SetToggleConsumerPriorityAlarm()
+CPropertyMeshTextSource*
+    SetLocalWind()
+    SetShortenSails()
+    SetToggleDecalCondition()
+    SetVisible()
+CPropertyMetaPersistentTextSource*
+    GetPropertyID()
+    PropertyID : property<int>
+CPropertyModuleOwnerTextSource*
+    AdditionalModule : property<CGameObject>
+    AmountIrrigatedModules : property<int>
+    AmountIrrigatedModules_CapAtLimit : property<int>
+    AmountNotIrrigatedModules : property<int>
+    CosmeticModuleCountIncludingPreview : property<int>
+    CosmeticModuleLimit : property<int>
+    DefaultModuleGUID : property<int>
+    FertilizerModule : property<CGameObject>
+    GetAdditionalModule()
+    GetAmountIrrigatedModules()
+    GetAmountIrrigatedModules_CapAtLimit()
+    GetAmountNotIrrigatedModules()
+    GetCosmeticModuleCountIncludingPreview()
+    GetCosmeticModuleLimit()
+    GetDefaultModuleGUID()
+    GetFertilizerModule()
+    GetHasAdditionalModule()
+    GetHasFertilizerModule()
+    GetHasNonIrrigatedModulesBelowLimit()
+    GetMainModuleLimit()
+    GetModuleCount()
+    GetModuleCountBP()
+    GetModuleCountForGUID()
+    GetModuleCountIncludeNonWorking()
+    GetModuleCountIncludeNonWorking_CapAtLimit()
+    GetModuleCountIncludingPreview()
+    GetModuleCountIncludingPreviewExcludingNonWorking()
+    GetModuleLimit()
+    GetModuleLimitForGUID()
+    GetPalaceModuleCount()
+    GetPalaceModuleLimit()
+    GetRemainingBuildRights()
+    HasAdditionalModule : property<bool>
+    HasFertilizerModule : property<bool>
+    HasNonIrrigatedModulesBelowLimit : property<bool>
+    MainModuleLimit : property<int>
+    ModuleCount : property<int>
+    ModuleCountIncludeNonWorking : property<int>
+    ModuleCountIncludeNonWorking_CapAtLimit : property<int>
+    ModuleCountIncludingPreview : property<int>
+    ModuleCountIncludingPreviewExcludingNonWorking : property<int>
+    ModuleLimit : property<int>
+    PalaceModuleCount : property<int>
+    PalaceModuleLimit : property<int>
+CPropertyMonumentTextSource*
+    CurrentPhase : property<int>
+    CurrentProductivity : property<float>
+    CycleTime : property<rdtime>
+    EventWorkforce : property<CAsset>
+    EventWorkforceUsed : property<int>
+    FillStorage : property<bool>
+    FullOutputStorage : property<bool>
+    GetAvailableProduct()
+    GetCurrentPhase()
+    GetCurrentProductivity()
+    GetCycleTime()
+    GetEconomyModifier()
+    GetEventGoodsRange()
+    GetEventGoodsReductionPercent()
+    GetEventMaxUsableWorkforceAmount()
+    GetEventWorkforce()
+    GetEventWorkforceByGUID()
+    GetEventWorkforceUsed()
+    GetEventWorkforceUsedByGUID()
+    GetFillStorage()
+    GetFullOutputStorage()
+    GetHasNeededFertility()
+    GetIsEventFinished()
+    GetIsEventPreparing()
+    GetIsEventRunning()
+    GetIsInConstructionState()
+    GetMaxPhase()
+    GetNeededFertility()
+    GetNeededProduct()
+    GetNeedsAFertility()
+    GetNewspaperProductivityByArmamentEffect()
+    GetNewspaperProductivityByProductivityEffect()
+    GetNewspaperProductivityIncrease()
+    GetNoWarehouseInRange()
+    GetPostboxProductivity()
+    GetPostboxResidents()
+    GetProductivity()
+    GetProductivityBase()
+    GetProductivityBoostPotential()
+    GetProductivityFarmFieldBoost()
+    GetProductivityUpgrade()
+    GetProgress()
+    GetRelativeCycleTime()
+    GetRemainingEventTime()
+    GetRemainingTime()
+    GetTeleportsProducedGoodsDirectlyIntoAreaStorage()
+    GetUpgradeTarget()
+    HasNeededFertility : property<bool>
+    IsEventFinished : property<bool>
+    IsEventPreparing : property<bool>
+    IsEventRunning : property<bool>
+    MaxPhase : property<int>
+    NeededFertility : property<CAsset>
+    NeedsAFertility : property<bool>
+    NewspaperProductivityByArmamentEffect : property<float>
+    NewspaperProductivityByProductivityEffect : property<float>
+    NewspaperProductivityIncrease : property<float>
+    NoWarehouseInRange : property<bool>
+    PostboxProductivity : property<float>
+    PostboxResidents : property<int>
+    Productivity : property<float>
+    ProductivityBase : property<float>
+    ProductivityBoostPotential : property<float>
+    ProductivityFarmFieldBoost : property<float>
+    ProductivityUpgrade : property<float>
+    Progress : property<float>
+    RelativeCycleTime : property<rdtime>
+    RemainingEventTime : property<rdtime>
+    RemainingTime : property<rdsdk::CRDStringW>
+    SetCheatMicroPhase()
+    SetCheatSkipEventTime()
+    SetCheatUpgradeMicro()
+    SetOpenExhibitionUI()
+    SetPauseUpgrade()
+    TeleportsProducedGoodsDirectlyIntoAreaStorage : property<bool>
+    ToggleCheatFertility()
+    UpgradeTarget : property<rdsdk::CRDStringW>
+CPropertyMotorizableTextSource*
+    GetIsMotorized()
+    IsMotorized : property<bool>
+CPropertyNameableTextSource*
+    GetName()
+    Name : property<rdsdk::CRDStringW>
+    SetName()
+CPropertyPalaceMinistryTextSource*
+    EffectRange : property<int>
+    GetEffectRange()
+    SetDecreeTier()
+    SetMinistryType()
+CPropertyPalaceTextSource*
+    AttractivenesNeededForCurrentParagonLevel : property<int>
+    AttractivenesNeededForNextParagonLevel : property<int>
+    CurrentParagonLevel : property<int>
+    GetActiveBaseOrParagonEffect()
+    GetAttractivenesNeededForCurrentParagonLevel()
+    GetAttractivenesNeededForNextParagonLevel()
+    GetAttractivenessNeededToUnlockMinistry()
+    GetBaseEffect()
+    GetCurrentParagonLevel()
+    GetIsMinistryUnlocked()
+    GetObject()
+    GetPalaceEffectRange()
+    GetParagonAttractivenessBonus()
+    GetParagonIslandStorageBonus()
+    GetParagonModuleInfluenceBonus()
+    GetParagonProductivityBonus()
+    GetParagonServiceRangeBonus()
+    GetParagonSpecialistSpawnBonus()
+    GetParagonWorforceBonus()
+    Object : property<CGameObject>
+    PalaceEffectRange : property<int>
+CPropertyPausableTextSource*
+    GetIsPaused()
+    GetIsPausedByQuest()
+    IsPaused : property<bool>
+    IsPausedByQuest : property<bool>
+    TogglePause()
+CPropertyPirateTextSource*
+    DebugIncreaseAreaOfActivityRange()
+CPropertyRandomMapObjectTextSource*
+    GetResourceAmount()
+    GetResourceCapacity()
+    ResourceAmount : property<int>
+    ResourceCapacity : property<int>
+    SetFiniteResourceAmount()
+CPropertyRecipeBuildingTextSource*
+    ChangeRecipe()
+CPropertyRepairCraneTextSource*
+    GetNewspaperProductivityIncrease()
+    GetRepairAmount()
+    GetRepairAmountPerSecond()
+    NewspaperProductivityIncrease : property<float>
+    RepairAmount : property<int>
+    RepairAmountPerSecond : property<float>
+CPropertyResidence7TextSource*
+    CurrentBaseHeat : property<float>
+    CurrentHeatSatisfaction : property<float>
+    CurrentMallNeedsSupply : property<int>
+    GetBusNeedDistanceSatisfaction()
+    GetCurrentBaseHeat()
+    GetCurrentHappinessForGood()
+    GetCurrentHeatForGood()
+    GetCurrentHeatSatisfaction()
+    GetCurrentMallNeedsSupply()
+    GetCurrentMoneyForGood()
+    GetCurrentResearchForGood()
+    GetCurrentSupplyForGood()
+    GetDebuffAmountForCategory()
+    GetEconomyModifier()
+    GetGoodViewStartValue()
+    GetGoodViewValue()
+    GetHappiness()
+    GetHappinessByAttractivity()
+    GetHappinessByBuffs()
+    GetHappinessByHotspots()
+    GetHappinessByNeeds()
+    GetHappinessDebuffForNeedByCategory()
+    GetHappinessWorkingCondition()
+    GetHeatByUpgrades()
+    GetInfluence()
+    GetIsBusNeedSatisfactionReduced()
+    GetMallNeedsCategory()
+    GetMallNeedsCategoryCount()
+    GetMallNeedsSatisfaction()
+    GetMaxHappinessForGood()
+    GetMaxHeatForGood()
+    GetMaxInfluence()
+    GetMaxMallNeedsSupply()
+    GetMaxMoneyForGood()
+    GetMaxResearchForGood()
+    GetMaxSupplyForGood()
+    GetMoneyOutput()
+    GetNegativeGoodViewInfluence()
+    GetOccupancy()
+    GetPopulationLevel()
+    GetPopulationMovesIn()
+    GetPopulationMovesOut()
+    GetPositiveGoodViewInfluence()
+    GetResearchOutput()
+    GetResidentCount()
+    GetResidentLimitBySupply()
+    GetResidentMax()
+    GetResidentMaxFromBonusNeeds()
+    GetSameHeightGoodViewInfluence()
+    GetSatisfaction()
+    GetSatisfactionTrend()
+    GetTargetResidentsFromBaseNeeds()
+    GetTotalHappinessDebuffForNeed()
+    GetWorkforceOutput()
+    GoodViewStartValue : property<int>
+    GoodViewValue : property<int>
+    Happiness : property<float>
+    HappinessByAttractivity : property<float>
+    HappinessByBuffs : property<float>
+    HappinessByHotspots : property<float>
+    HappinessByNeeds : property<float>
+    HappinessWorkingCondition : property<float>
+    HeatByUpgrades : property<float>
+    Influence : property<int>
+    MallNeedsCategoryCount : property<int>
+    MaxInfluence : property<int>
+    MaxMallNeedsSupply : property<int>
+    MoneyOutput : property<int>
+    NegativeGoodViewInfluence : property<int>
+    Occupancy : property<float>
+    PopulationLevel : property<CAsset>
+    PopulationMovesIn : property<bool>
+    PopulationMovesOut : property<bool>
+    PositiveGoodViewInfluence : property<int>
+    ResearchOutput : property<int>
+    ResidentCount : property<int>
+    ResidentLimitBySupply : property<int>
+    ResidentMax : property<int>
+    ResidentMaxFromBonusNeeds : property<int>
+    SameHeightGoodViewInfluence : property<int>
+    SetCheatFill()
+    SetEconomyModifier()
+    TargetResidentsFromBaseNeeds : property<int>
+    WorkforceOutput : property<float>
+CPropertyRiverTextSource*
+    SetMoveRiverLevel()
+CPropertySelectionTextSource*
+    GetIsSelected()
+    IsSelected : property<bool>
+CPropertySellableTextSource*
+    AffordableByCurrentParticipant : property<bool>
+    BuyNet()
+    CanBeSoldToTrader : property<bool>
+    CheatBuy()
+    CurrentParticipantBuyPrice : property<CBuildCost>
+    GetAffordableByCurrentParticipant()
+    GetCanBeSoldToTrader()
+    GetCurrentParticipantBuyPrice()
+    GetOnSale()
+    GetSellPrice()
+    OnSale : property<bool>
+    SellPrice : property<CBuildCost>
+    SetOnSale()
+CPropertyShipIncidentTextSource*
+    ActiveIncidentType : property<int>
+    CheatEndAnyInfection()
+    CheatEndInfection()
+    CheatIgnoreIncidentPriority()
+    CheatInfect()
+    CheatInfectRandom()
+    GetActiveIncidentType()
+    GetIsInfected()
+    GetRemainingDuration()
+    IsInfected : property<bool>
+    RemainingDuration : property<rdtime>
+    ToggleDebugRenderRadius()
+CPropertyShipMaintenanceTextSource*
+    GetMaintenance()
+    Maintenance : property<int>
+CPropertyShipyardTextSource*
+    CurrentConstructionGUID : property<int>
+    GetBuildCostForShip()
+    GetConstructionTime()
+    GetCurrentConstructionGUID()
+    GetIsCurrentConstructionGUID()
+    GetNewspaperProductivityIncrease()
+    GetProgress()
+    GetRemainingRelativeTime()
+    NewspaperProductivityIncrease : property<float>
+    Progress : property<float>
+    RemainingRelativeTime : property<rdtime>
+    SetCheatSkipRemainingTime()
+CPropertyTradeRouteVehicleTextSource*
+    GetIsPaused()
+    GetLoadingSpeedFactor()
+    GetOnCharterRoute()
+    GetOnMailRoute()
+    GetOnOilRoute()
+    GetOnRegularRoute()
+    GetRouteName()
+    IsPaused : property<bool>
+    LoadingSpeedFactor : property<float>
+    OnCharterRoute : property<bool>
+    OnMailRoute : property<bool>
+    OnOilRoute : property<bool>
+    OnRegularRoute : property<bool>
+    RouteName : property<rdsdk::CRDStringW>
+CPropertyTraderTextSource*
+    ClearSellCooldown()
+    ForceBuild()
+    ShipTradeFailed()
+CPropertyVisitorHarborTextSource*
+    AreaVisitors : property<CAreaVisitors>
+    GetAreaVisitors()
+CPropertyWalkingTextSource*
+    AffectedByWind : property<bool>
+    BaseSpeedWithStaticSpeedFactors : property<float>
+    BaseSpeedWithStaticSpeedFactors_MaxWindSlowdown : property<float>
+    BaseSpeedWithStaticSpeedFactors_MaxWindSpeedup : property<float>
+    BaseSpeedWithUpgrades : property<float>
+    BaseSpeedWithUpgrades_MaxWindSlowdown : property<float>
+    BaseSpeedWithUpgrades_MaxWindSpeedup : property<float>
+    DebugStop()
+    GetAffectedByWind()
+    GetBaseSpeedWithStaticSpeedFactors()
+    GetBaseSpeedWithStaticSpeedFactors_MaxWindSlowdown()
+    GetBaseSpeedWithStaticSpeedFactors_MaxWindSpeedup()
+    GetBaseSpeedWithUpgrades()
+    GetBaseSpeedWithUpgrades_MaxWindSlowdown()
+    GetBaseSpeedWithUpgrades_MaxWindSpeedup()
+    GetIsMoving()
+    GetSessionTransferSpeedFactor()
+    SessionTransferSpeedFactor : property<float>
+    SetDebugGoto()
+    SetUnsetIdleTickCount()
+CPropertyWarehouseTextSource*
+    GetStorageBonus()
+    GetStorageBonusInclModules()
+    GetStorageDifferenceToIslandStorage()
+    GetStrategicGood()
+    StorageBonus : property<int>
+    StorageBonusInclModules : property<int>
+    StrategicGood : property<int>
+CPropertyWateredTextSource*
+    GetIsWatered()
+    GetRequiresWater()
+    IsWatered : property<bool>
+    RequiresWater : property<bool>
+CQuestInstanceTextSource*
+    GetHasEnded()
+    GetIsActive()
+    GetQuestDescriptionText()
+    GetQuestObjectives()
+    GetQuestStoryText()
+    GetStateReachable()
+    GetTimeLeft()
+    HasEnded : property<bool>
+    IsActive : property<bool>
+    QuestDescriptionText : property<int>
+    QuestObjectives : property<CQuestObjectiveList>
+    QuestStoryText : property<int>
+    SetAbortedNet()
+    SetActiveNet()
+    SetFailedNet()
+    SetReachedNet()
+    SetTriggerAbortPopupNet()
+    StateReachable : property<bool>
+    TimeLeft : property<rdtime>
+    ToggleForceQuestTrackerVisibility()
+    ToggleQuestConditionTreeVisibility()
+CQuestManagerTextSource*
+    CheatEndPoolCooldownNet()
+    CheatEndQuestBlockingNet()
+    CheatEndQuestTimerNet()
+    CheatResetQuestByGUIDNet()
+    CheatResetQuestNet()
+    DebugParticipant()
+    DebugQuestGUID()
+    EnableQuestPoolForCurrentPlayer()
+    GetQuest()
+    ResetTutorialQuestsNet()
+    SetReachSelectedQuest()
+    StartQuestForCurrentPlayerNet()
+    TriggerGiantApeEasterEgg()
+    TriggerQuestConfirmationAcceptedNet()
+CQuestObjectiveListTextSource*
+CRecipeAssetTextSource*
+    GetGetUnlockConditionFluffText()
+    GetGuid()
+    GetHasUnlockConditionFluffUnlockText()
+    GetIcon()
+    GetText()
+    GetUnlockConditionFluffText : property<CAsset>
+    Guid : property<int>
+    HasUnlockConditionFluffUnlockText : property<bool>
+    Icon : property<rdsdk::CRDStringW>
+    Text : property<rdsdk::CRDStringW>
+CRecordingManagerTextSource*
+    GetPlayer()
+    GetRecorder()
+    Player : property<CRecordingPlayer>
+    Recorder : property<CGamePlayRecorder>
+    SetBackToTitleAndCleanUp()
+    SetFeatureEnabled()
+    SetNeverCleanUpFlag()
+    SetSelectSubPage()
+    SetSelectedSavegameOption()
+    SetSpawnEnemyShip()
+    SetStartStopRecording()
+CRecordingPlayerTextSource*
+    GetStartPlayback()
+    SetCancelReplay()
+    SetEnableRerecording()
+    SetEnableSuccessChecks()
+    SetPlaybackDebugLog()
+    SetSelectedOption()
+    SetSilentSuccessChecks()
+    StartPlayback : property<bool>
+CRegrowManagerTextSource*
+CRenovatabilityCheckerTextSource*
+    Costs : property<CBuildCost>
+    GetCosts()
+    GetIsRenovatable()
+    IsRenovatable : property<bool>
+CResearchManagerTextSource*
+    CraftingProduct : property<int>
+    CraftingTimeLeft : property<rdtime>
+    DonationStorageValue : property<int>
+    DonationStorageValueOverflow : property<int>
+    DonationValueOfItemUnderCursor : property<int>
+    FertilitySwapAffectedBuildingAmount : property<int>
+    FertilitySwapAffectedBuildingType : property<int>
+    GetAmountOfRecipesInTotal()
+    GetAmountOfResearchedRecipes()
+    GetAmountOfResearchedRecipesInPool()
+    GetAvailableWorkforce()
+    GetCraftingMinimumWorkforceAvailable()
+    GetCraftingProduct()
+    GetCraftingTimeLeft()
+    GetDonationStorageValue()
+    GetDonationStorageValueOverflow()
+    GetDonationValueOfItem()
+    GetDonationValueOfItemUnderCursor()
+    GetFertilitySwapAffectedBuildingAmount()
+    GetFertilitySwapAffectedBuildingType()
+    GetGodlikeAmount()
+    GetIsCraftingInProcess()
+    GetIsGodlikePermit()
+    GetIsItemUnderCursorDonatable()
+    GetItemCraftingMaximumWorkforceAmount()
+    GetItemCraftingMaximumWorkforceTime()
+    GetItemCraftingMinimumWorkforceAmount()
+    GetItemCraftingMinimumWorkforceTime()
+    GetItemCraftingResearchCosts()
+    GetItemCraftingResearchCostsNotQueued()
+    GetResearchCraftingCostOverCap()
+    GetResearchCraftingCostPayable()
+    IsCraftingInProcess : property<bool>
+    IsItemUnderCursorDonatable : property<bool>
+    SetAddGodlikeCheat()
+    SetAddToDonationStorage()
+    SetCheatAllRecipes()
+    SetClearDonationStorage()
+    SetCraftOrAddToQueue()
+    SetDonateItemUnderCursor()
+    SetDonateItemsInStorage()
+    SetRemoveFromDonationStorage()
+    SetRemoveQueuedEntry()
+    SetResearchCenterWorkforceAmount()
+    SetResearchRecipes()
+    SetSelectRecipes()
+    SetSkipCraftingTimeCheat()
+    SetTransferCraftedItems()
+CRewardsManagerTextSource*
+    GetIsClubReward()
+CRootTextSource*
+    Account : property<CAccountManager>
+    AccountSettings : property<CAccountSettings>
+    Achievements : property<CAchievementManager>
+    ActiveTrade : property<CActiveTradeManager>
+    AiConstruction : property<CAIConstructionManager>
+    AiUnit : property<CAIUnitManager>
+    Animals : property<CAnimalManager>
+    Area : property<CAreaLoader>
+    AreaCoast : property<CSessionCoastManager>
+    AreaFetch : property<CAreaFetchManager>
+    AreaManager : property<CAreaManager>
+    AreaNeedUnlock : property<CAreaNeedUnlockManager>
+    AreaPopulation : property<CAreaPopulationManager>
+    AreaProductDelta : property<CAreaProductDeltaManager>
+    AreaResidenceConsumption : property<CAreaResidenceConsumptionManager>
+    Attractivity : property<CAreaAttractivityManager>
+    Blueprint : property<CBlueprintManager>
+    BuildMode : property<CBuildModeManager>
+    BuildPermits : property<CMetaPropertyBuildPermits>
+    CameraSequenceManager : property<CCameraSequenceManager>
+    Cheat : property<CCheatManager>
+    Conditions : property<CConditionManager>
+    Contracts : property<CTradeContractManager>
+    Cooldown : property<CSessionCooldownManager>
+    Daytime : property<CDaytimeManager>
+    DebugRender : property<CDebugRenderManager>
+    DesyncRecover : property<CDesyncRecoverFlow>
+    DifficultyHelper : property<CDifficultyHelper>
+    Discovery : property<CDiscoveryManager>
+    DlcUpgrade : property<CCorporationDlcUpgradeManager>
+    Economy : property<CEconomyManager>
+    EconomyStatistic : property<CEconomyStatisticManager>
+    EngineMetrics : property<CEngineMetricInfos>
+    Expedition : property<CMetaPropertyExpeditionUser>
+    Feedback : property<CSessionFeedbackManager>
+    FreeAreaProductivity : property<CSessionFreeAreaProductivityManager>
+    FullscreenMovieQueueManager : property<CFullscreenMovieQueueManager>
+    GUI : property<CGUIManager>
+    Game : property<CGameManager>
+    GameClock : property<CGameClock>
+    GameSetup : property<CGameSetupManager>
+    GamepadActionManager : property<CGamepadActionManager>
+    GetAccount()
+    GetAccountSettings()
+    GetAchievementAssetData()
+    GetAchievements()
+    GetActiveTrade()
+    GetAiConstruction()
+    GetAiUnit()
+    GetAnd()
+    GetAnimals()
+    GetArea()
+    GetAreaCoast()
+    GetAreaFetch()
+    GetAreaManager()
+    GetAreaManagerByIslandGUID()
+    GetAreaNeedUnlock()
+    GetAreaPopulation()
+    GetAreaProductDelta()
+    GetAreaResidenceConsumption()
+    GetAssetData()
+    GetAssetForValue()
+    GetAttractivity()
+    GetBaseSpeed()
+    GetBaseSpeed_MaxWindSlowdown()
+    GetBaseSpeed_MaxWindSpeedup()
+    GetBlueprint()
+    GetBuildMode()
+    GetBuildPermits()
+    GetCameraSequenceManager()
+    GetCheat()
+    GetConditions()
+    GetContracts()
+    GetCooldown()
+    GetDaytime()
+    GetDebugRender()
+    GetDesyncRecover()
+    GetDifficultyHelper()
+    GetDiscovery()
+    GetDlcUpgrade()
+    GetEcoDeltaCausedBy()
+    GetEcoQualityIcon()
+    GetEcoQualityIndexCausedBy()
+    GetEconomy()
+    GetEconomyStatistic()
+    GetEngineMetrics()
+    GetExpedition()
+    GetFactoryAssetData()
+    GetFeedback()
+    GetFestivalManager()
+    GetFreeAreaProductivity()
+    GetFullscreenMovieQueueManager()
+    GetGUI()
+    GetGame()
+    GetGameClock()
+    GetGameObject()
+    GetGameSetup()
+    GetGamepadActionManager()
+    GetGreater()
+    GetHappiness()
+    GetHappyDayEventManager()
+    GetIncidents()
+    GetInfoTip()
+    GetInput()
+    GetInterface()
+    GetIrrigation()
+    GetIsEcoImpactCausedBy()
+    GetIsGamepadModeActive()
+    GetIsNintendoProControllerActive()
+    GetIsPassiveTradeFeatureEnabled()
+    GetItem()
+    GetItemAssetData()
+    GetLoadingPier()
+    GetLoadingSpeedFactorForGUID()
+    GetMemorize()
+    GetMetaGameManager()
+    GetMetaIncidents()
+    GetMetaInfluence()
+    GetMetaObjects()
+    GetMilitary()
+    GetModInfo()
+    GetMods()
+    GetMoney()
+    GetNewspaper()
+    GetNot()
+    GetNotifications()
+    GetObjects()
+    GetOnline()
+    GetOptions()
+    GetPalace()
+    GetPalaceDecreeData()
+    GetParticipants()
+    GetPath()
+    GetPause()
+    GetPlayerHasLostTargetShip()
+    GetPopulationAssetData()
+    GetPopup()
+    GetProductAssetData()
+    GetQuests()
+    GetRailway()
+    GetRandom()
+    GetRecipeAssetData()
+    GetRecords()
+    GetRefGuid()
+    GetRefOid()
+    GetRegrow()
+    GetResearch()
+    GetRewards()
+    GetSavegame()
+    GetSavegameFetcher()
+    GetScenarioItemTrade()
+    GetScenarioWorkshop()
+    GetScenarios()
+    GetSeason()
+    GetSelection()
+    GetSessionCamera()
+    GetSessionParticipants()
+    GetSessionTransfer()
+    GetSessionTransferSpeedFactorForGUID()
+    GetShortcutManager()
+    GetSound()
+    GetStamp()
+    GetStaticData()
+    GetStreetOverlay()
+    GetTarget()
+    GetTerrain()
+    GetText()
+    GetToolOneDataHelper()
+    GetToolOneHelper()
+    GetToolOneManager()
+    GetTradeRoute()
+    GetUnlock()
+    GetVisitors()
+    GetWeather()
+    GetWinLose()
+    GetWorkforceTransferManager()
+    GetWorldMap()
+    Happiness : property<CAreaHappinessManager>
+    HappyDayEventManager : property<CHappyDayEventManager>
+    HideUndiscoverVisuals()
+    Incidents : property<CIncidentManager>
+    InfoTip : property<CInfoTipManager>
+    Input : property<CInputManager>
+    Interface : property<CUIBindings>
+    Irrigation : property<CIrrigationManager>
+    IsGamepadModeActive : property<bool>
+    IsNintendoProControllerActive : property<bool>
+    IsPassiveTradeFeatureEnabled : property<bool>
+    Item : property<CItemSessionManager>
+    LoadingPier : property<CLoadingPierManager>
+    Memorize : property<CMemorizeManager>
+    MetaGameManager : property<CMetaGameManager>
+    MetaIncidents : property<CMetaIncidentManager>
+    MetaInfluence : property<CMetaPropertyInfluence>
+    MetaObjects : property<CMetaGameObjectManager>
+    Military : property<CMilitaryManager>
+    ModInfo : property<CModInfo>
+    Mods : property<CModManager>
+    Money : property<CMetaMoneyManager>
+    Newspaper : property<CNewspaperManager>
+    Notifications : property<CNotificationManager>
+    Objects : property<CGameObjectManager>
+    Online : property<COnlineManager>
+    Options : property<COptionsManager>
+    Palace : property<CPropertyPalace>
+    Participants : property<CParticipantManager>
+    Path : property<CPathManager>
+    Pause : property<CPauseManager>
+    PlayerHasLostTargetShip : property<bool>
+    Popup : property<CGenericPopupManager>
+    Quests : property<CQuestManager>
+    Railway : property<CAreaRailwayManager>
+    Random : property<CSessionRandomManager>
+    Records : property<CRecordingManager>
+    RefGuid : property<int>
+    RefOid : property<GameObjectID>
+    Regrow : property<CRegrowManager>
+    Research : property<CResearchManager>
+    Rewards : property<CRewardsManager>
+    Savegame : property<CSavegameManager>
+    SavegameFetcher : property<CFetchSavegameFlow>
+    ScenarioItemTrade : property<CScenarioItemTradeManager>
+    ScenarioWorkshop : property<CScenarioWorkshopManager>
+    Scenarios : property<CScenarioManager>
+    Season : property<CSeasonManager>
+    Selection : property<CSelectionManager>
+    SessionCamera : property<CSessionCameraManager>
+    SessionParticipants : property<CSessionParticipantManager>
+    SessionTransfer : property<CSessionTransferManager>
+    SetEnableObjectGroup()
+    SetToggleEnable()
+    ShortcutManager : property<CShortcutManager>
+    ShowPhotographyNewspaper()
+    Sound : property<CSoundManager>
+    Stamp : property<CStampManager>
+    StaticData : property<VirtualSpaceStaticData>
+    StreetOverlay : property<CStreetOverlayManager>
+    Target : property<CTargetManager>
+    Terrain : property<CTerrainManager>
+    Text : property<CTextManager>
+    ToggleDebugInfo()
+    ToolOneDataHelper : property<CGameToolOneDataHelper>
+    ToolOneHelper : property<CToolOneTextHelper>
+    ToolOneManager : property<CToolOneManager>
+    TradeRoute : property<CTradeRouteManager>
+    Unlock : property<CUnlockManager>
+    Visitors : property<CVisitorManager>
+    Weather : property<CWeatherManager>
+    WinLose : property<CWinLoseManager>
+    WorkforceTransferManager : property<CWorkforceTransferManager>
+    WorldMap : property<CWorldMapSessionManager>
+CSavegameManagerTextSource*
+    DownloadLiveSavegames()
+    GetTimeSinceSaving()
+    ResetLiveSavegamesSourceFolder()
+    SetLiveSavegamesSourceFolder()
+    SortLiveSavegames()
+    TimeSinceSaving : property<double>
+    UpdateLiveSavegames()
+CScenarioItemTradeManagerTextSource*
+    CancelItemTransfer()
+    ConfirmItemTransfer()
+    SpawnItemTraderAtSelection()
+CScenarioManagerTextSource*
+    GGJ : property<CGreenGameJamHelper>
+    GetBadgeAchievedAtAll()
+    GetBadgeAchievedFirstTimeThisRun()
+    GetBadgeAchievedThisRun()
+    GetGGJ()
+    GetMedalAchievedAtAll()
+    GetMedalAchievedFirstTimeThisRun()
+    GetMedalAchievedThisRun()
+    GetScenarioGUID()
+    GetScenarioName()
+    ResetLastSeenPromotion()
+    ResetScenario()
+    SaveAccount()
+    ScenarioGUID : property<int>
+    SetMedalReached()
+    SetResetBadges()
+CScenarioWorkshopManagerTextSource*
+    CheatRubberDots()
+    GetOwnedItemCount()
+    GetOwnedPackageCount()
+    IsGUIDPackageContent()
+    ReRecover()
+    ResetBoughtItems()
+    ResetRubberDots()
+    ResetSawGrandGalleryIntro()
+    ResetScenarioWorkshopPackage()
+    TryAddScenarioWorkshopPackagesToSession()
+    TryBuyScenarioWorkshopPackage()
+CScriptManagerTextSource*
+    SetEnablePython()
+CSeasonManagerTextSource*
+    ActiveSeason : property<int>
+    CurrentSeasonFluffText : property<rdsdk::CRDStringW>
+    GetActiveSeason()
+    GetCurrentSeasonAllGoods()
+    GetCurrentSeasonFluffText()
+    GetCurrentSeasonTradeBuff()
+    GetCurrentSeasonTradeGoodsFluff()
+    GetCurrentSeasonTradeGoodsName()
+    GetNextSeason()
+    GetNextSeasonFluffText()
+    GetNextSeasonName()
+    GetNextSeasonType()
+    GetRemainingSeasonTime()
+    NextSeason : property<int>
+    NextSeasonFluffText : property<rdsdk::CRDStringW>
+    NextSeasonName : property<rdsdk::CRDStringW>
+    NextSeasonType : property<rdsdk::CRDStringW>
+    RemainingSeasonTime : property<rdtime>
+    SetCheatEndCurrentSeasonIn20s()
+    SetCheatOverwriteNextSeason()
+    SetCheatToggleSkipVisualUpdates()
+    SetEnabled()
+CSelectionGroupControllerTextSource*
+    AddToLast()
+    GetGroupID()
+    GetGroupSize()
+    GetIsEmpty()
+    SetRestore()
+    SetStore()
+CSelectionManagerTextSource*
+    ChangeParticipantOfSelected()
+    ContainsWarship : property<bool>
+    DestructSelected()
+    GetContainsWarship()
+    GetObject()
+    GetPicked()
+    GetSelectionGroup()
+    Object : property<CGameObject>
+    Picked : property<CGameObject>
+    SelectIslandKontor()
+    SelectionGroup : property<CSelectionGroupController>
+    SetChangeAlternativeGrassColor()
+    SetEnableDebugDrawPicking()
+    SetSelectNextRuin()
+    TogglePauseForBuildingsOfSelectedType()
+    UpgradeSelected()
+    UpgradeSelectedFloor()
+CSessionCameraManagerTextSource*
+    CheatToGameObject()
+    JumpToEasterEgg()
+    SetDebugLookAtPosX()
+    SetDebugLookAtPosZ()
+    SwitchControl()
+    ToWorldPos()
+    ToggleAllRewards()
+    ToggleSuperSpeed()
+CSessionCoastManagerTextSource*
+CSessionCooldownManagerTextSource*
+    GetMonumentEventAreaName()
+    GetMonumentEventBlocked()
+    GetMonumentEventRemainingCooldown()
+    MonumentEventAreaName : property<rdsdk::CRDStringW>
+    MonumentEventBlocked : property<bool>
+    MonumentEventRemainingCooldown : property<rdtime>
+CSessionFeedbackManagerTextSource*
+    SetBehaviourFilter()
+    SetHideFeedbackInArea()
+    SetUnHideFeedbackInArea()
+    ToggleCollectDebugTimestamps()
+CSessionFreeAreaProductivityManagerTextSource*
+CSessionParticipantManagerTextSource*
+    GetParticipant()
+    SetCheatCreateSessionParticipant()
+CSessionRandomManagerTextSource*
+    GenerateSequence()
+    SetGenerationAmount()
+    SetGenerationGranularity()
+CSessionTradeRouteGoodInfoTextSource*
+    Amount : property<int>
+    GetAmount()
+    GetGoodData()
+    GetGuid()
+    GetLoading()
+    GoodData : property<CAsset>
+    Guid : property<int>
+    Loading : property<bool>
+CSessionTradeRouteStationInfoTextSource*
+    CurrentParticipantHasTradeRights : property<bool>
+    GetCurrentParticipantHasTradeRights()
+    GetGood()
+    GetHasGood()
+    GetIsCliffIsland()
+    GetStationBelongsToCurrentParticipant()
+    IsCliffIsland : property<bool>
+    StationBelongsToCurrentParticipant : property<bool>
+CSessionTradeRouteTextSource*
+    ActiveErrorCount : property<int>
+    AllShipsPausedActive : property<bool>
+    GetActiveErrorCount()
+    GetAllShipsPausedActive()
+    GetConfiguredGoodNotTradedActive()
+    GetGoodsDontMatchActive()
+    GetIsErrorActive()
+    GetIslandUnderSiegeActive()
+    GetLoadedGoodNeverUnloadedActive()
+    GetLongWaitingTimeActive()
+    GetLostShipName()
+    GetMismatchingGoodActive()
+    GetMismatchingGoodActiveForGood()
+    GetNoGoodsActive()
+    GetNoShipsActive()
+    GetNoTradeRightsActive()
+    GetNoValidPierActive()
+    GetNotEnoughSlotsErrorActive()
+    GetNotEnoughSlotsForShipsErrorActive()
+    GetNotEnoughStationsActive()
+    GetStation()
+    GetStorageEmptyActive()
+    GetStorageFullActive()
+    GetUnloadedGoodNeverLoadedActive()
+    NoGoodsActive : property<bool>
+    NoShipsActive : property<bool>
+    NotEnoughStationsActive : property<bool>
+CSessionTransferManagerTextSource*
+    GetIsTransfering()
+    GetTargetSession()
+    GetTransferTimeLeft()
+CShipFleetTextSource*
+CShortcutManagerTextSource*
+    GetHasShortcutTooltip()
+    GetShortcutTooltip()
+CSoundManagerTextSource*
+    GetPlayCameraSoundEffect()
+    GetStopCameraSoundEffect()
+    ResetDebugEmitterFilter()
+    SetCheatPlaySound()
+    SetDebugEmitterFilter()
+    ToggleAdvancedDebug()
+    ToggleDebugFlag()
+    ToggleGlobalPersistentEvents()
+    ToggleProfiling()
+CStampManagerTextSource*
+    GetStampIcon()
+    GetStampName()
+    SetBuildStamp()
+    SetCreateStamp()
+CStatisticsHistoryDataTextSource*
+    GetPopulationAmount()
+    GetProductAmount()
+    GetProductConsumption()
+    GetProductGeneration()
+    GetTimeSinceSnapshot()
+CStreetOverlayManagerTextSource*
+    ToggleEnableStatus()
+    ToggleInfoLayerVisibility()
+CTargetManagerTextSource*
+    DestructionCosts : property<CBuildCost>
+    DestructionPayback : property<CBuildCost>
+    GetDestructionCosts()
+    GetDestructionPayback()
+    GetIsBlueprint()
+    GetUpgradeContainsOnlyStreets()
+    GetUpgradeCosts()
+    IsBlueprint : property<bool>
+    UpgradeContainsOnlyStreets : property<bool>
+    UpgradeCosts : property<CBuildCost>
+CTerrainManagerTextSource*
+    ToggleRiverDebugDraw()
+CTextManagerTextSource*
+    SetValidateAllTexts()
+CTextSourceListValueTextSource*
+    GetGuid()
+    GetIcon()
+    GetText()
+    GetValue()
+    Guid : property<int>
+    Icon : property<rdsdk::CRDStringW>
+    Text : property<rdsdk::CRDStringW>
+    Value : property<rdsdk::CRDStringW>
+CTextSourceObjectWrapperTextSource*
+    GetIsArea()
+    GetIsAsset()
+    GetIsInt()
+    GetIsObject()
+    IsArea : property<bool>
+    IsAsset : property<bool>
+    IsInt : property<bool>
+    IsObject : property<bool>
+CTextSourceUnlockDataEntryTextSource*
+    CurrentAmount : property<rdint64>
+    GetCurrentAmount()
+    GetGuid()
+    GetHasOperatorAnd()
+    GetHasOperatorOr()
+    GetIcon()
+    GetTargetAmount()
+    GetText()
+    Guid : property<int>
+    HasOperatorAnd : property<bool>
+    HasOperatorOr : property<bool>
+    Icon : property<rdsdk::CRDStringW>
+    TargetAmount : property<rdint64>
+    Text : property<rdsdk::CRDStringW>
+CTextSourceUtilityTextSource*
+CToolOneManagerTextSource*
+CToolOneTextHelperTextSource*
+    BaseShareInfluence : property<int>
+    DowngradePaybackSelected : property<CBuildCost>
+    GetAffectedByWind()
+    GetAmountPalaceModulesForCompanyLevel()
+    GetAttackDamage()
+    GetAttractiveness()
+    GetBarrageDuration()
+    GetBaseShareInfluence()
+    GetBaseSpeed()
+    GetBaseSpeed_MaxWindSlowdown()
+    GetBaseSpeed_MaxWindSpeedup()
+    GetBombardementTargetText()
+    GetBuildCost()
+    GetBuildCostSelected()
+    GetBuildingCategory()
+    GetBuildingOutput()
+    GetConstructionCategoryDescription()
+    GetDLCIcon()
+    GetDLCName()
+    GetDPS()
+    GetDowngradePaybackSelected()
+    GetEffectivityPercentage()
+    GetEffectivityTargetGroup()
+    GetExpeditionDescription()
+    GetExpeditionDifficulty()
+    GetExpeditionIcon()
+    GetExpeditionItemFluff()
+    GetExpeditionName()
+    GetExpeditionRegion()
+    GetExpeditionThreatFirstAttribute()
+    GetForwardedEffectGuidOrSelf()
+    GetGetProductInProductionRegionListDLC()
+    GetGroupSelectionMixed()
+    GetGroupSelectionMoveIndividually()
+    GetGroupSelectionStayTogether()
+    GetHasEffectivitiy()
+    GetHasItemActionDescription()
+    GetHasSlotType()
+    GetHasStatusEffectChain()
+    GetHighscoreIcon()
+    GetHitPoints()
+    GetInfoDescription()
+    GetIsAnyModule()
+    GetIsBombardementAmmo()
+    GetIsBoostedByIrrigation()
+    GetIsForwardingEffect()
+    GetIsItemRarityQuest()
+    GetIsMailProduct()
+    GetIsMainModule()
+    GetIsMonument()
+    GetIsObjectEffectTarget()
+    GetIsOrnamentalPack()
+    GetIsPalaceModule()
+    GetIsProductInCurrentProductionRegionList()
+    GetIsProductInProductionRegionList()
+    GetIsSlotObject()
+    GetIsTree()
+    GetItemActionDescription()
+    GetItemActiveBuff()
+    GetItemAllocation()
+    GetItemCooldown()
+    GetItemDuration()
+    GetItemExclusiveGroup()
+    GetItemGUIDFromEffectOrEffectContainer()
+    GetItemHasAllocation()
+    GetItemHasCharges()
+    GetItemHasExclusiveGroup()
+    GetItemHasExpeditionAttribute()
+    GetItemIsActive()
+    GetItemIsDestroyedAfterCooldown()
+    GetItemIsSpecialist()
+    GetItemRarity()
+    GetItemRarityColor()
+    GetItemSet()
+    GetItemTradePrice()
+    GetKamikazeItemDamageForSelected()
+    GetMainBuildingOutput()
+    GetMaxPopulationNeededForUnlocks()
+    GetMinistryIndex()
+    GetMinistryName()
+    GetNextUnlockAttractiveness()
+    GetPalaceRangePerModule()
+    GetPermitSource()
+    GetProductBasePrice()
+    GetProductCategory()
+    GetReloadTimeInMS()
+    GetRequiredDlcForAsset()
+    GetRequiresDirectCanalConnection()
+    GetRequiresIrrigation()
+    GetSelectionAggresive()
+    GetSelectionContainsDropGood()
+    GetSelectionControlledByCoopPartner()
+    GetSelectionDefensive()
+    GetSelectionMixedStance()
+    GetSelectionStandGround()
+    GetShaftCount()
+    GetShipMaintenance()
+    GetSkinCategoryDescription()
+    GetSkinDescription()
+    GetSkinName()
+    GetSlotAmount()
+    GetSocketAmount()
+    GetStartProducts()
+    GetStatusEffectChainDescription()
+    GetStatusEffectChainDuration()
+    GetWeaponIcon()
+    GroupSelectionMixed : property<bool>
+    GroupSelectionMoveIndividually : property<bool>
+    GroupSelectionStayTogether : property<bool>
+    HighscoreIcon : property<rdsdk::CRDStringW>
+    MainBuildingOutput : property<CAsset>
+    PalaceRangePerModule : property<int>
+    SelectionAggresive : property<bool>
+    SelectionContainsDropGood : property<bool>
+    SelectionControlledByCoopPartner : property<bool>
+    SelectionDefensive : property<bool>
+    SelectionMixedStance : property<bool>
+    SelectionStandGround : property<bool>
+CTradeContractManagerTextSource*
+    DebugSelectGoodForMoreInfo()
+    FillPyramid()
+    GetConditionForImportGood()
+    GetCurrentExportLevelNameForGood()
+    GetExchangeRatio()
+    GetExportLevelColorForGood()
+    GetExportLevelNameForGood()
+    GetExportModifierForGood()
+    GetExportXPForGood()
+    GetHighestExportGood()
+    GetImportLevel()
+    GetIsConditionContractCounter()
+    GetIsConditionExportCounter()
+    GetIsConditionImportCounter()
+    GetIsExportLevel()
+    GetIsImportGoodLocked()
+    GetIsImporting()
+    GetLevelColor()
+    GetLevelName()
+    GetModifier()
+    GetNeededExportXP()
+    GetNeededExportXPForGood()
+    GetProgressForGood()
+    GetReachedLevelForProduct()
+    GetTradeHistory()
+    GetTraderDescription()
+    GetTraderIcon()
+    GetTraderMoodImage()
+    GetTraderName()
+    GetTraderStatus()
+    HighestExportGood : property<CAsset>
+    IncreaseGoodXP()
+    RemoveContract()
+    SetExportAmount()
+    SetExportGoodGUID()
+    SetImportAmount()
+    SetImportGoodGUID()
+    SetTraderGUID()
+    SkipLoadingTime()
+    SkipTransit()
+    ToggleSkipTransit()
+CTradeOfferInfoTextSource*
+    Amount : property<int>
+    EndlessAmount : property<bool>
+    GetAmount()
+    GetEndlessAmount()
+    GetGuid()
+    GetPrice()
+    Guid : property<int>
+    Price : property<int>
+CTradeRouteManagerTextSource*
+    GetRoute()
+    GetUIEditRoute()
+    SetShowRouteUI()
+    UIEditRoute : property<CSessionTradeRoute>
+CTransferActionHandlerTextSource*
+    SetDontUse()
+CTransporterQueueTextSource*
+    GetProcessing()
+    GetProcessingMax()
+    GetQueued()
+    Processing : property<int>
+    ProcessingMax : property<int>
+    Queued : property<int>
+CUIBindingsTextSource*
+    ChatInput()
+    JumpToSession()
+    OpenInfluencePopUp()
+    OpenStatisticsIncomeMenu()
+    OpenStatisticsItemMenu()
+    OpenStatisticsPopulationMenu()
+    OpenStatisticsProductionMenu()
+    OpenStatisticsShipList()
+    OpenStatisticsStorageMenu()
+    PopUI()
+    ReloadUI()
+    ResetUIProfilingSceneNameFilter()
+    ResetUiScreenConfig()
+    SetUIProfilingSceneNameFilter()
+    SetUiScreenHorizontalPosition()
+    SetUiScreenHorizontalSpacing()
+    SetUiScreenScaling()
+    SetUiScreenVerticalPosition()
+    SetUiScreenVerticalSpacing()
+    SimulateGamepadInUI()
+    SimulatePlatformInUI()
+    ToggleBuildmenu()
+    ToggleCompanyMenu()
+    ToggleDebugAlwaysShowReward()
+    ToggleDebugUI()
+    ToggleDiplomacyMenu()
+    ToggleHighlightDynamicButtonPrompts()
+    ToggleMetaUI()
+    TogglePauseMenu()
+    TogglePostcardView()
+    ToggleQuickNavigationMap()
+    ToggleRotatingCameraView()
+    ToggleRotatingCameraViewWithoutSlot()
+    ToggleShipList()
+    ToggleStateUpdates()
+    ToggleStateVisibility()
+    ToggleTraderouteMenu()
+    ToggleUI()
+    ToggleUiPlayground()
+    ToggleVersionLabel()
+CUnlockManagerTextSource*
+    GetIsUnlocked()
+    SetRelock()
+    SetRelockNet()
+    SetUnlock()
+    SetUnlockNet()
+CUpgradabilityCheckerTextSource*
+    GetIsUpgradable()
+    GetUpgradeCosts()
+    GetUpgradeTargetGUID()
+    IsUpgradable : property<bool>
+    UpgradeCosts : property<CBuildCost>
+    UpgradeTargetGUID : property<int>
+CVisitorManagerTextSource*
+    GetArea()
+    SetResetArea()
+    ToggleDebugFlag()
+CVoiceChatTextSource*
+    GetIsIgnored()
+    GetIsMicMuted()
+    GetIsSpeakerMuted()
+    IsMicMuted : property<bool>
+    IsSpeakerMuted : property<bool>
+CWeatherManagerTextSource*
+    ForcePreset()
+    SetChangeWind()
+    SetToggleMirageEffect()
+    ToggleWindRender()
+CWinLoseManagerTextSource*
+    CheatScenarioFinished()
+    DefeatCurrentPlayer()
+    LoseCurrentPlayer()
+    WinCurrentPlayer()
+CWorkforceIslandTransferTextSource*
+    Amount : property<float>
+    GetAmount()
+    GetSourceArea()
+    GetTargetArea()
+    SourceArea : property<CConstructionArea>
+    TargetArea : property<CConstructionArea>
+CWorkforceMapTextSource*
+    GetBalance()
+    GetConsumption()
+    GetProduction()
+CWorkforceTransferManagerTextSource*
+    GetAvailableWorkforce()
+    GetEmployedWorkforceOnArea()
+    GetHasActiveWorkforcePool()
+    GetIsAddedToWorkforcePool()
+    GetProvidedWorkforceOnArea()
+    GetTransferedWorkforce()
+CWorldMapSessionManagerTextSource*
+    GetFleet()

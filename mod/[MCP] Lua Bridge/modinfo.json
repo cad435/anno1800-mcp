@@ -1,0 +1,22 @@
+{
+  "Version": "0.3.1",
+  "ModID": "anno1800mcp_lua_bridge",
+  "IncompatibleIds": null,
+  "ModDependencies": null,
+  "LoadAfterIds": null,
+  "Category": {
+    "English": "Tools"
+  },
+  "ModName": {
+    "English": "MCP Lua Bridge",
+    "German": "MCP Lua-Bridge"
+  },
+  "Description": {
+    "English": "Local file bridge between the game's Lua API and the Anno1800Mcp companion app (heartbeat + Lua eval via files in Documents\\Anno 1800\\mcp-bridge). Does nothing without the app.",
+    "German": "Lokale Datei-Brücke zwischen der Lua-API des Spiels und der Anno1800Mcp-App (Heartbeat + Lua-Ausführung über Dateien in Dokumente\\Anno 1800\\mcp-bridge). Ohne die App passiert nichts."
+  },
+  "KnownIssues": null,
+  "DLCDependencies": null,
+  "CreatorName": "cad435",
+  "CreatorContact": null
+}

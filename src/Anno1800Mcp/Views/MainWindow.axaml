@@ -1,0 +1,233 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vm="using:Anno1800Mcp.ViewModels"
+        xmlns:v="using:Anno1800Mcp.Views"
+        x:Class="Anno1800Mcp.Views.MainWindow"
+        x:DataType="vm:MainWindowViewModel"
+        Title="Anno 1800 MCP"
+        Icon="/Assets/app.ico"
+        Width="1100" Height="760" MinWidth="760" MinHeight="480">
+
+  <Window.Styles>
+    <!-- Statuspunkt in der Titelleiste: rot = aus, grün = läuft -->
+    <Style Selector="Ellipse.dot">
+      <Setter Property="Width" Value="9" />
+      <Setter Property="Height" Value="9" />
+      <Setter Property="Fill" Value="#C0563E" />
+      <Setter Property="VerticalAlignment" Value="Center" />
+    </Style>
+    <Style Selector="Ellipse.dot.ok">
+      <Setter Property="Fill" Value="#7CC46A" />
+    </Style>
+    <!-- Karte (Spieltextur btn_card) -->
+    <Style Selector="v|AnnoFrame.card">
+      <Setter Property="Texture" Value="card" />
+      <Setter Property="Slice" Value="16" />
+      <Setter Property="Padding" Value="22,16,22,20" />
+      <Setter Property="Fallback" Value="#E8FBF4E2" />
+      <Setter Property="FallbackBorder" Value="{StaticResource AnnoBorderBrush}" />
+    </Style>
+    <!-- Lila Überschriftenband (Spieltextur bgr_infotip_header) -->
+    <Style Selector="v|AnnoFrame.ribbon">
+      <Setter Property="Texture" Value="infotip_header" />
+      <Setter Property="Slice" Value="6,6,14,6" />
+      <Setter Property="Padding" Value="14,4,26,5" />
+      <Setter Property="HorizontalAlignment" Value="Left" />
+      <Setter Property="Margin" Value="-8,0,0,4" />
+      <Setter Property="Fallback" Value="{StaticResource AnnoPurpleBrush}" />
+    </Style>
+    <Style Selector="TextBlock.state">
+      <Setter Property="Foreground" Value="#3F6B2E" />
+    </Style>
+    <Style Selector="TextBlock.state.missing">
+      <Setter Property="Foreground" Value="#A8321E" />
+      <Setter Property="FontWeight" Value="Bold" />
+    </Style>
+    <Style Selector="Border.chip">
+      <Setter Property="Background" Value="#B8201814" />
+      <Setter Property="BorderBrush" Value="#C8A86A" />
+      <Setter Property="BorderThickness" Value="1" />
+      <Setter Property="CornerRadius" Value="12" />
+      <Setter Property="Padding" Value="10,4,12,4" />
+    </Style>
+  </Window.Styles>
+
+  <!-- Hintergrund: Pergament aus dem Spiel -->
+  <v:AnnoFrame Texture="background" Cover="True" Fallback="{StaticResource AnnoParchmentBrush}">
+    <DockPanel>
+
+      <!-- Titelband mit Ornament (Spieltextur bg_header_pattern) -->
+      <Panel DockPanel.Dock="Top" Height="80">
+        <v:AnnoFrame Texture="header_pattern" Cover="True" Fallback="#23211C" />
+        <Border Background="#40000000" />
+        <Border VerticalAlignment="Bottom" Height="3" Background="#C8A86A" />
+        <Grid ColumnDefinitions="Auto,*,Auto" Margin="22,0,18,3">
+          <StackPanel VerticalAlignment="Center" Spacing="0">
+            <TextBlock Classes="title" Text="Anno 1800 · MCP" />
+            <TextBlock Classes="subtitle" Text="Spielzustand für Claude Code – Inseln, Waren, Graphen" />
+          </StackPanel>
+          <StackPanel Grid.Column="2" Orientation="Horizontal" Spacing="8" VerticalAlignment="Center">
+            <Border Classes="chip" ToolTip.Tip="{Binding GameState}">
+              <StackPanel Orientation="Horizontal" Spacing="7">
+                <Ellipse Classes="dot" Classes.ok="{Binding GameOk}" />
+                <TextBlock Classes="chip" Text="{Binding GameChip}" />
+              </StackPanel>
+            </Border>
+            <Border Classes="chip" ToolTip.Tip="{Binding BridgeState}">
+              <StackPanel Orientation="Horizontal" Spacing="7">
+                <Ellipse Classes="dot" Classes.ok="{Binding BridgeOk}" />
+                <TextBlock Classes="chip" Text="{Binding BridgeChip}" />
+              </StackPanel>
+            </Border>
+            <Border Classes="chip" ToolTip.Tip="{Binding McpState}">
+              <StackPanel Orientation="Horizontal" Spacing="7">
+                <Ellipse Classes="dot" Classes.ok="{Binding McpOk}" />
+                <TextBlock Classes="chip" Text="{Binding McpChip}" />
+              </StackPanel>
+            </Border>
+          </StackPanel>
+        </Grid>
+      </Panel>
+
+      <TabControl Margin="16,10,16,14" SelectedIndex="{Binding SelectedTabIndex}">
+
+        <TabItem Header="Status">
+          <ScrollViewer>
+            <StackPanel Spacing="14" Margin="2,6,6,6">
+              <v:AnnoFrame Classes="card">
+                <StackPanel Spacing="8">
+                  <v:AnnoFrame Classes="ribbon"><TextBlock Classes="ribbon" Text="MCP-Server" /></v:AnnoFrame>
+                  <TextBlock Text="{Binding McpState}" />
+                  <TextBlock Classes="label" Text="In Claude Code eintragen (einmalig):" Margin="0,4,0,0" />
+                  <Grid ColumnDefinitions="*,Auto" ColumnSpacing="10">
+                    <SelectableTextBlock Grid.Column="0" Text="{Binding ClaudeAddCommand}" FontFamily="{StaticResource AnnoMono}"
+                                         VerticalAlignment="Center" TextWrapping="Wrap" />
+                    <Button Grid.Column="1" Content="Kopieren" Click="CopyCommand_Click" />
+                  </Grid>
+                </StackPanel>
+              </v:AnnoFrame>
+
+              <v:AnnoFrame Classes="card">
+                <StackPanel Spacing="8">
+                  <v:AnnoFrame Classes="ribbon"><TextBlock Classes="ribbon" Text="Spiel" /></v:AnnoFrame>
+                  <Grid ColumnDefinitions="Auto,*" RowDefinitions="Auto,Auto,Auto,Auto,Auto,Auto,Auto" ColumnSpacing="18" RowSpacing="7">
+                    <TextBlock Classes="label" Text="Anno 1800:" />
+                    <TextBlock Grid.Column="1" Text="{Binding GameState}" />
+                    <TextBlock Grid.Row="1" Classes="label" Text="Lua-Bridge:" />
+                    <TextBlock Grid.Row="1" Grid.Column="1" Text="{Binding BridgeState}" TextWrapping="Wrap" />
+                    <TextBlock Grid.Row="2" Classes="label" Text="Neuester Spielstand:" />
+                    <TextBlock Grid.Row="2" Grid.Column="1" Text="{Binding NewestSave}" TextWrapping="Wrap" />
+                    <TextBlock Grid.Row="3" Classes="label" Text="Installation:" />
+                    <SelectableTextBlock Grid.Row="3" Grid.Column="1" Text="{Binding InstallDir}" />
+                    <TextBlock Grid.Row="4" Classes="label" Text="Dokumente:" />
+                    <SelectableTextBlock Grid.Row="4" Grid.Column="1" Text="{Binding DocumentsDir}" />
+                    <TextBlock Grid.Row="5" Classes="label" Text="Bridge-Mod:" VerticalAlignment="Center" />
+                    <StackPanel Grid.Row="5" Grid.Column="1" Orientation="Horizontal" Spacing="12">
+                      <TextBlock Text="{Binding BridgeModState}" VerticalAlignment="Center" />
+                      <Button Content="{Binding BridgeModButton}" Command="{Binding InstallBridgeModCommand}" />
+                    </StackPanel>
+                    <TextBlock Grid.Row="6" Classes="label" Text="Bauen:" VerticalAlignment="Center" />
+                    <CheckBox Grid.Row="6" Grid.Column="1" IsChecked="{Binding AllowBuild}"
+                              Content="Schreib-Werkzeuge erlauben: Bauen, Speicherstadt-Verträge (vorher sichern!)" />
+                  </Grid>
+                </StackPanel>
+              </v:AnnoFrame>
+
+              <v:AnnoFrame Classes="card">
+                <StackPanel Spacing="8">
+                  <v:AnnoFrame Classes="ribbon"><TextBlock Classes="ribbon" Text="Spiel-Assets" /></v:AnnoFrame>
+                  <TextBlock Text="{Binding AssetsState}" TextWrapping="Wrap" />
+                  <TextBlock Classes="label" TextWrapping="Wrap"
+                             Text="Icons, Texturen und Spieldaten werden beim Start aus der eigenen Installation gelesen und nur lokal abgelegt (nicht mit dem Projekt ausgeliefert)." />
+                </StackPanel>
+              </v:AnnoFrame>
+            </StackPanel>
+          </ScrollViewer>
+        </TabItem>
+
+        <TabItem Header="Mods">
+          <v:AnnoFrame Classes="card" Margin="2,6,6,6">
+            <Grid RowDefinitions="Auto,Auto,Auto,*,Auto,*" RowSpacing="9">
+              <v:AnnoFrame Classes="ribbon"><TextBlock Classes="ribbon" Text="Mods des Spielstands" /></v:AnnoFrame>
+              <StackPanel Grid.Row="1" Orientation="Horizontal" Spacing="10">
+                <TextBlock Classes="label" Text="Quelle:" VerticalAlignment="Center" />
+                <ComboBox ItemsSource="{Binding Sources}" SelectedItem="{Binding SelectedSource}" MinWidth="240" />
+                <Button Content="Aktualisieren" Command="{Binding RefreshCommand}" />
+              </StackPanel>
+              <TextBlock Grid.Row="2" Text="{Binding PlanSummary}" FontWeight="SemiBold" />
+              <ListBox Grid.Row="3" ItemsSource="{Binding RequiredMods}">
+                <ListBox.ItemTemplate>
+                  <DataTemplate x:DataType="vm:ModRow">
+                    <Grid ColumnDefinitions="*,90,110,110" ColumnSpacing="8">
+                      <TextBlock Text="{Binding Name}" TextTrimming="CharacterEllipsis" ToolTip.Tip="{Binding Url}" />
+                      <TextBlock Grid.Column="1" Classes="label" Text="{Binding Version}" />
+                      <TextBlock Grid.Column="2" Classes="label" Text="{Binding SubMods}" />
+                      <TextBlock Grid.Column="3" Text="{Binding Status}" FontWeight="SemiBold" Classes="state" Classes.missing="{Binding !Installed}" />
+                    </Grid>
+                  </DataTemplate>
+                </ListBox.ItemTemplate>
+              </ListBox>
+              <TextBlock Grid.Row="4" Classes="label" Text="Abonniert, aber beim Lauf nicht geladen:" />
+              <ListBox Grid.Row="5" ItemsSource="{Binding OtherMods}">
+                <ListBox.ItemTemplate>
+                  <DataTemplate x:DataType="vm:ModRow">
+                    <Grid ColumnDefinitions="*,90,110" ColumnSpacing="8">
+                      <TextBlock Text="{Binding Name}" TextTrimming="CharacterEllipsis" ToolTip.Tip="{Binding Url}" />
+                      <TextBlock Grid.Column="1" Classes="label" Text="{Binding Version}" />
+                      <TextBlock Grid.Column="2" Text="{Binding Status}" Classes="state" Classes.missing="{Binding !Installed}" />
+                    </Grid>
+                  </DataTemplate>
+                </ListBox.ItemTemplate>
+              </ListBox>
+            </Grid>
+          </v:AnnoFrame>
+        </TabItem>
+
+        <TabItem Header="Lua">
+          <v:AnnoFrame Classes="card" Margin="2,6,6,6">
+            <Grid RowDefinitions="Auto,Auto,*,Auto,2*" RowSpacing="9">
+              <v:AnnoFrame Classes="ribbon"><TextBlock Classes="ribbon" Text="Lua im Spiel ausführen" /></v:AnnoFrame>
+              <TextBlock Grid.Row="1" Classes="label" TextWrapping="Wrap"
+                         Text="Rückgabe per return. Achtung: Befehle wirken auf den Spielstand. Gebäude nur in der aktiven Session lesen." />
+              <TextBox Grid.Row="2" Text="{Binding LuaInput}" AcceptsReturn="True" FontFamily="{StaticResource AnnoMono}" TextWrapping="NoWrap" />
+              <Button Grid.Row="3" Content="Ausführen (Strg+Enter)" Command="{Binding RunLuaCommand}" HotKey="Ctrl+Enter" HorizontalAlignment="Left" />
+              <TextBox Grid.Row="4" Text="{Binding LuaOutput}" IsReadOnly="True" FontFamily="{StaticResource AnnoMono}" TextWrapping="Wrap" />
+            </Grid>
+          </v:AnnoFrame>
+        </TabItem>
+
+        <TabItem Header="Graph">
+          <Grid RowDefinitions="Auto,*" RowSpacing="8" Margin="2,6,6,6">
+            <v:AnnoFrame Classes="card" Padding="18,10,18,12">
+              <WrapPanel Orientation="Horizontal" ItemSpacing="10" LineSpacing="6">
+                <TextBlock Classes="label" Text="Graph:" VerticalAlignment="Center" />
+                <ComboBox ItemsSource="{Binding GraphNames}" SelectedItem="{Binding SelectedGraph}" MinWidth="240" VerticalAlignment="Center" />
+                <CheckBox Content="Neuestem folgen" IsChecked="{Binding FollowLatestGraph}" VerticalAlignment="Center" />
+                <Button Content="Einpassen" Click="Fit_Click" ToolTip.Tip="Alle Knoten zeigen (auch: Doppelklick in den Graphen)" />
+                <Button Content="Neu anordnen" Click="Relayout_Click" />
+                <TextBlock Text="{Binding GraphInfo}" Classes="label" VerticalAlignment="Center" />
+              </WrapPanel>
+            </v:AnnoFrame>
+            <Panel Grid.Row="1">
+              <Border CornerRadius="4" BoxShadow="0 3 8 0 #50000000" Background="#40000000" Margin="2" />
+              <Border CornerRadius="4" ClipToBounds="True" Margin="2">
+                <v:GraphCanvas x:Name="GraphView" Doc="{Binding CurrentGraph}" />
+              </Border>
+              <Border CornerRadius="4" BorderBrush="#B8975A" BorderThickness="2" Margin="2" IsHitTestVisible="False" />
+            </Panel>
+          </Grid>
+        </TabItem>
+
+        <TabItem Header="Protokoll">
+          <v:AnnoFrame Classes="card" Margin="2,6,6,6">
+            <Grid RowDefinitions="Auto,*" RowSpacing="9">
+              <v:AnnoFrame Classes="ribbon"><TextBlock Classes="ribbon" Text="Protokoll" /></v:AnnoFrame>
+              <ListBox Grid.Row="1" ItemsSource="{Binding LogLines}" FontFamily="{StaticResource AnnoMono}" FontSize="12.5" />
+            </Grid>
+          </v:AnnoFrame>
+        </TabItem>
+
+      </TabControl>
+    </DockPanel>
+  </v:AnnoFrame>
+</Window>

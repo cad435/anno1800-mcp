@@ -1,0 +1,20 @@
+bin/
+obj/
+.vs/
+*.user
+# Spieldaten / Spielstand-Kopien nie einchecken
+research/
+*.a7s
+*.rda
+tools/bin/
+hook/proxy/out/
+__pycache__/
+*.pyc
+
+# Nur lokal: Arbeitsnotizen mit eigenen Pfaden, eigene Mod-Liste und mod.io-Sicherung
+CLAUDE.md
+docs/Mods_Hauptspielstand.md
+docs/backup/
+
+# Build-Ausgabe von build.cmd
+out/

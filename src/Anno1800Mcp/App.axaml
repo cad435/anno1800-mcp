@@ -1,0 +1,230 @@
+<Application xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:v="using:Anno1800Mcp.Views"
+             x:Class="Anno1800Mcp.App"
+             RequestedThemeVariant="Light">
+
+  <!-- Anno-Stil: Pergament, dunkelbraune Tinte, lila Knöpfe mit goldener Schrift.
+       Texturen (Pergament, Reiter, Karten, Kopfband) kommen zur Laufzeit aus der eigenen Spielinstallation
+       (Views/AnnoTextures, AnnoFrame); ohne sie greifen die Ersatzfarben unten. -->
+  <Application.Resources>
+    <FontFamily x:Key="AnnoFont">Palatino Linotype, Book Antiqua, Georgia, serif</FontFamily>
+    <FontFamily x:Key="AnnoMono">Consolas, Cascadia Mono, monospace</FontFamily>
+
+    <Color x:Key="AnnoInk">#4F310F</Color>
+    <Color x:Key="AnnoInkLight">#78562E</Color>
+    <Color x:Key="AnnoParchment">#ECD9AC</Color>
+    <Color x:Key="AnnoPaper">#FBF4E2</Color>
+    <Color x:Key="AnnoPurple">#58346E</Color>
+    <Color x:Key="AnnoPurpleDark">#2E1A3A</Color>
+    <Color x:Key="AnnoGold">#FFE39F</Color>
+    <Color x:Key="AnnoBorder">#9A7A4A</Color>
+
+    <SolidColorBrush x:Key="AnnoInkBrush" Color="{StaticResource AnnoInk}" />
+    <SolidColorBrush x:Key="AnnoInkLightBrush" Color="{StaticResource AnnoInkLight}" />
+    <SolidColorBrush x:Key="AnnoParchmentBrush" Color="{StaticResource AnnoParchment}" />
+    <SolidColorBrush x:Key="AnnoPaperBrush" Color="{StaticResource AnnoPaper}" />
+    <SolidColorBrush x:Key="AnnoPurpleBrush" Color="{StaticResource AnnoPurple}" />
+    <SolidColorBrush x:Key="AnnoGoldBrush" Color="{StaticResource AnnoGold}" />
+    <SolidColorBrush x:Key="AnnoBorderBrush" Color="{StaticResource AnnoBorder}" />
+    <LinearGradientBrush x:Key="AnnoButtonFallback" StartPoint="0%,0%" EndPoint="0%,100%">
+      <GradientStop Offset="0" Color="#8A62A6" />
+      <GradientStop Offset="0.45" Color="#58346E" />
+      <GradientStop Offset="1" Color="#3A2148" />
+    </LinearGradientBrush>
+
+    <!-- Fluent-Theme umfärben (Textfelder, Auswahlboxen, Listen, Häkchen) -->
+    <Color x:Key="SystemAccentColor">#58346E</Color>
+    <SolidColorBrush x:Key="TextControlBackground" Color="#F2FBF4E2" />
+    <SolidColorBrush x:Key="TextControlBackgroundPointerOver" Color="#FFFDF8EC" />
+    <SolidColorBrush x:Key="TextControlBackgroundFocused" Color="#FFFFFBF2" />
+    <SolidColorBrush x:Key="TextControlForeground" Color="{StaticResource AnnoInk}" />
+    <SolidColorBrush x:Key="TextControlForegroundPointerOver" Color="{StaticResource AnnoInk}" />
+    <SolidColorBrush x:Key="TextControlForegroundFocused" Color="{StaticResource AnnoInk}" />
+    <SolidColorBrush x:Key="TextControlBorderBrush" Color="{StaticResource AnnoBorder}" />
+    <SolidColorBrush x:Key="TextControlBorderBrushPointerOver" Color="{StaticResource AnnoInkLight}" />
+    <SolidColorBrush x:Key="TextControlBorderBrushFocused" Color="{StaticResource AnnoPurple}" />
+    <SolidColorBrush x:Key="TextControlSelectionHighlightColor" Color="#9058346E" />
+    <SolidColorBrush x:Key="TextControlPlaceholderForeground" Color="{StaticResource AnnoInkLight}" />
+
+    <SolidColorBrush x:Key="ComboBoxBackground" Color="#F2FBF4E2" />
+    <SolidColorBrush x:Key="ComboBoxBackgroundPointerOver" Color="#FFFDF8EC" />
+    <SolidColorBrush x:Key="ComboBoxBackgroundPressed" Color="#FFEFE2C2" />
+    <SolidColorBrush x:Key="ComboBoxForeground" Color="{StaticResource AnnoInk}" />
+    <SolidColorBrush x:Key="ComboBoxBorderBrush" Color="{StaticResource AnnoBorder}" />
+    <SolidColorBrush x:Key="ComboBoxBorderBrushPointerOver" Color="{StaticResource AnnoInkLight}" />
+    <SolidColorBrush x:Key="ComboBoxDropDownBackground" Color="{StaticResource AnnoPaper}" />
+    <SolidColorBrush x:Key="ComboBoxDropDownBorderBrush" Color="{StaticResource AnnoBorder}" />
+    <SolidColorBrush x:Key="ComboBoxDropDownGlyphForeground" Color="{StaticResource AnnoInk}" />
+    <SolidColorBrush x:Key="ComboBoxItemForeground" Color="{StaticResource AnnoInk}" />
+    <SolidColorBrush x:Key="ComboBoxItemForegroundPointerOver" Color="{StaticResource AnnoInk}" />
+    <SolidColorBrush x:Key="ComboBoxItemForegroundSelected" Color="{StaticResource AnnoPurpleDark}" />
+    <SolidColorBrush x:Key="ComboBoxItemForegroundSelectedPointerOver" Color="{StaticResource AnnoPurpleDark}" />
+    <SolidColorBrush x:Key="ComboBoxItemBackgroundPointerOver" Color="#30B08A4A" />
+    <SolidColorBrush x:Key="ComboBoxItemBackgroundSelected" Color="#4058346E" />
+    <SolidColorBrush x:Key="ComboBoxItemBackgroundSelectedPointerOver" Color="#5558346E" />
+
+    <SolidColorBrush x:Key="SystemControlHighlightListLowBrush" Color="#30B08A4A" />
+    <SolidColorBrush x:Key="SystemControlHighlightListMediumBrush" Color="#45B08A4A" />
+    <SolidColorBrush x:Key="SystemControlHighlightListAccentLowBrush" Color="#3558346E" />
+    <SolidColorBrush x:Key="SystemControlHighlightListAccentMediumBrush" Color="#4558346E" />
+    <SolidColorBrush x:Key="SystemControlHighlightListAccentHighBrush" Color="#5558346E" />
+
+    <SolidColorBrush x:Key="CheckBoxCheckBackgroundFillChecked" Color="{StaticResource AnnoPurple}" />
+    <SolidColorBrush x:Key="CheckBoxCheckBackgroundFillCheckedPointerOver" Color="#6E4588" />
+    <SolidColorBrush x:Key="CheckBoxCheckBackgroundFillCheckedPressed" Color="{StaticResource AnnoPurpleDark}" />
+    <SolidColorBrush x:Key="CheckBoxCheckBackgroundFillUnchecked" Color="#F2FBF4E2" />
+    <SolidColorBrush x:Key="CheckBoxCheckBackgroundStrokeUnchecked" Color="{StaticResource AnnoBorder}" />
+    <SolidColorBrush x:Key="CheckBoxCheckBackgroundStrokeUncheckedPointerOver" Color="{StaticResource AnnoInkLight}" />
+    <SolidColorBrush x:Key="CheckBoxCheckGlyphForegroundChecked" Color="{StaticResource AnnoGold}" />
+    <SolidColorBrush x:Key="CheckBoxCheckGlyphForegroundCheckedPointerOver" Color="{StaticResource AnnoGold}" />
+
+    <!-- Knöpfe: lila Anno-Knopf (Spieltextur) mit goldener Schrift -->
+    <ControlTheme x:Key="{x:Type Button}" TargetType="Button">
+      <Setter Property="Foreground" Value="{StaticResource AnnoGoldBrush}" />
+      <Setter Property="FontFamily" Value="{StaticResource AnnoFont}" />
+      <Setter Property="FontWeight" Value="Bold" />
+      <Setter Property="FontSize" Value="14" />
+      <Setter Property="Padding" Value="18,6" />
+      <Setter Property="MinHeight" Value="32" />
+      <Setter Property="HorizontalContentAlignment" Value="Center" />
+      <Setter Property="VerticalContentAlignment" Value="Center" />
+      <Setter Property="Cursor" Value="Hand" />
+      <Setter Property="Template">
+        <ControlTemplate>
+          <Panel>
+            <Border CornerRadius="4" BoxShadow="0 2 4 0 #55000000" Background="#3A2148" />
+            <v:AnnoFrame Texture="button_purple" Slice="6" Fallback="{StaticResource AnnoButtonFallback}" FallbackRadius="4" />
+            <Border CornerRadius="4" BorderThickness="1" BorderBrush="#C8A86A" />
+            <Border Name="PART_Glow" CornerRadius="4" Background="White" Opacity="0" />
+            <ContentPresenter Name="PART_ContentPresenter"
+                              Content="{TemplateBinding Content}" ContentTemplate="{TemplateBinding ContentTemplate}"
+                              Padding="{TemplateBinding Padding}" Foreground="{TemplateBinding Foreground}"
+                              HorizontalContentAlignment="{TemplateBinding HorizontalContentAlignment}"
+                              VerticalContentAlignment="{TemplateBinding VerticalContentAlignment}" />
+          </Panel>
+        </ControlTemplate>
+      </Setter>
+      <Style Selector="^:pointerover /template/ Border#PART_Glow">
+        <Setter Property="Opacity" Value="0.14" />
+      </Style>
+      <Style Selector="^:pressed /template/ Border#PART_Glow">
+        <Setter Property="Background" Value="Black" />
+        <Setter Property="Opacity" Value="0.22" />
+      </Style>
+      <Style Selector="^:disabled">
+        <Setter Property="Opacity" Value="0.5" />
+      </Style>
+    </ControlTheme>
+
+    <!-- Reiter: Pergament-Reiter mit abgeschrägter Ecke (Spieltexturen normal/hover/selected) -->
+    <ControlTheme x:Key="{x:Type TabItem}" TargetType="TabItem">
+      <Setter Property="Foreground" Value="{StaticResource AnnoInkBrush}" />
+      <Setter Property="FontFamily" Value="{StaticResource AnnoFont}" />
+      <Setter Property="FontSize" Value="15" />
+      <Setter Property="FontWeight" Value="SemiBold" />
+      <Setter Property="Padding" Value="18,5,26,5" />
+      <Setter Property="Margin" Value="0,0,3,0" />
+      <Setter Property="MinHeight" Value="34" />
+      <Setter Property="Cursor" Value="Hand" />
+      <Setter Property="Template">
+        <ControlTemplate>
+          <Panel>
+            <v:AnnoFrame Name="PART_Frame" Texture="tab_normal" Slice="4,4,18,2" Padding="{TemplateBinding Padding}"
+                         Fallback="#E6D2A6" FallbackBorder="{StaticResource AnnoBorderBrush}">
+              <ContentPresenter Name="PART_ContentPresenter" Content="{TemplateBinding Header}"
+                                ContentTemplate="{TemplateBinding HeaderTemplate}" Foreground="{TemplateBinding Foreground}"
+                                HorizontalAlignment="Center" VerticalAlignment="Center" />
+            </v:AnnoFrame>
+            <Border Name="PART_Underline" VerticalAlignment="Bottom" Height="3" Margin="7,0,19,3" CornerRadius="1.5"
+                    Background="#58346E" IsVisible="False" />
+          </Panel>
+        </ControlTemplate>
+      </Setter>
+      <Style Selector="^:pointerover /template/ v|AnnoFrame#PART_Frame">
+        <Setter Property="Texture" Value="tab_hover" />
+      </Style>
+      <Style Selector="^:selected /template/ v|AnnoFrame#PART_Frame">
+        <Setter Property="Texture" Value="tab_selected" />
+        <Setter Property="Fallback" Value="{StaticResource AnnoPaperBrush}" />
+      </Style>
+      <Style Selector="^:selected">
+        <Setter Property="Foreground" Value="{StaticResource AnnoPurpleBrush}" />
+        <Setter Property="FontWeight" Value="Bold" />
+      </Style>
+      <!-- aktiver Reiter: lila Unterstrich (die Spieltexturen normal/selected unterscheiden sich kaum) -->
+      <Style Selector="^:selected /template/ Border#PART_Underline">
+        <Setter Property="IsVisible" Value="True" />
+      </Style>
+    </ControlTheme>
+  </Application.Resources>
+
+  <Application.Styles>
+    <FluentTheme />
+
+    <Style Selector="Window">
+      <Setter Property="FontFamily" Value="{StaticResource AnnoFont}" />
+      <Setter Property="FontSize" Value="14" />
+      <Setter Property="Foreground" Value="{StaticResource AnnoInkBrush}" />
+      <Setter Property="Background" Value="{StaticResource AnnoParchmentBrush}" />
+    </Style>
+
+    <!-- Überschriften und Beschriftungen -->
+    <Style Selector="TextBlock.title">
+      <Setter Property="FontSize" Value="26" />
+      <Setter Property="FontWeight" Value="Bold" />
+      <Setter Property="Foreground" Value="{StaticResource AnnoGoldBrush}" />
+    </Style>
+    <Style Selector="TextBlock.subtitle">
+      <Setter Property="FontSize" Value="13" />
+      <Setter Property="FontStyle" Value="Italic" />
+      <Setter Property="Foreground" Value="#E8D7AE" />
+    </Style>
+    <Style Selector="TextBlock.ribbon">
+      <Setter Property="FontSize" Value="16" />
+      <Setter Property="FontWeight" Value="Bold" />
+      <Setter Property="Foreground" Value="{StaticResource AnnoGoldBrush}" />
+    </Style>
+    <Style Selector="TextBlock.h2">
+      <Setter Property="FontSize" Value="17" />
+      <Setter Property="FontWeight" Value="Bold" />
+      <Setter Property="Foreground" Value="{StaticResource AnnoInkBrush}" />
+    </Style>
+    <Style Selector="TextBlock.label">
+      <Setter Property="Foreground" Value="{StaticResource AnnoInkLightBrush}" />
+    </Style>
+    <Style Selector="TextBlock.chip">
+      <Setter Property="FontSize" Value="12.5" />
+      <Setter Property="Foreground" Value="#F4E6C4" />
+    </Style>
+
+    <!-- Listen und Eingaben auf hellem Papier -->
+    <Style Selector="ListBox">
+      <Setter Property="Background" Value="#C8FBF4E2" />
+      <Setter Property="BorderBrush" Value="{StaticResource AnnoBorderBrush}" />
+      <Setter Property="BorderThickness" Value="1" />
+      <Setter Property="CornerRadius" Value="3" />
+      <Setter Property="Foreground" Value="{StaticResource AnnoInkBrush}" />
+    </Style>
+    <Style Selector="ListBoxItem">
+      <Setter Property="Padding" Value="10,5" />
+    </Style>
+    <Style Selector="TextBox">
+      <Setter Property="CornerRadius" Value="3" />
+    </Style>
+    <Style Selector="ComboBox">
+      <Setter Property="CornerRadius" Value="3" />
+    </Style>
+    <Style Selector="CheckBox">
+      <Setter Property="Foreground" Value="{StaticResource AnnoInkBrush}" />
+    </Style>
+    <Style Selector="ToolTip">
+      <Setter Property="Background" Value="{StaticResource AnnoPaperBrush}" />
+      <Setter Property="Foreground" Value="{StaticResource AnnoInkBrush}" />
+      <Setter Property="BorderBrush" Value="{StaticResource AnnoBorderBrush}" />
+    </Style>
+    <Style Selector="TabControl">
+      <Setter Property="Padding" Value="0,6,0,0" />
+    </Style>
+  </Application.Styles>
+</Application>
