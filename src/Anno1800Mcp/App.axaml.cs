@@ -20,7 +20,12 @@ public partial class App : Application
             var host = new McpHost(services);
             var vm = new MainWindowViewModel(services, host);
             desktop.MainWindow = new MainWindow { DataContext = vm };
-            desktop.Exit += (_, _) => host.StopAsync().GetAwaiter().GetResult();
+            // Beim Beenden: MCP-Server auf einem Hintergrund-Thread stoppen, höchstens 3 s warten (nie auf dem UI-Thread
+            // blockierend auf ein await warten – das war ein Deadlock, der den Prozess ohne Fenster weiterlaufen ließ)
+            desktop.Exit += (_, _) =>
+            {
+                try { Task.Run(host.StopAsync).Wait(TimeSpan.FromSeconds(3)); } catch { }
+            };
             _ = vm.StartAsync();
         }
         base.OnFrameworkInitializationCompleted();

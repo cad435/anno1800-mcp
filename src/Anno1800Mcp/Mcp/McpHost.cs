@@ -62,10 +62,12 @@ public sealed class McpHost(AppServices services)
         try
         {
             using var cts = new CancellationTokenSource(TimeSpan.FromSeconds(2));
-            await _app.StopAsync(cts.Token);
+            // ConfigureAwait(false): nicht auf den UI-Thread zurück – der wartet beim Beenden blockierend (sonst Deadlock,
+            // Prozess hing nach dem Schließen ohne Fenster weiter und stürzte beim Windows-Herunterfahren ab)
+            await _app.StopAsync(cts.Token).ConfigureAwait(false);
         }
         catch { }
-        await _app.DisposeAsync();
+        try { await _app.DisposeAsync().ConfigureAwait(false); } catch { }
         _app = null;
     }
 }
