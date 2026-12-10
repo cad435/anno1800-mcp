@@ -2,10 +2,13 @@
 
 Why, you ask? Honestly, I'm not exactly sure …
 
+
 MCP server for [Claude Code](https://claude.com/claude-code) that reads the live game state of Anno 1800. Runs as a small app next to the game.
 
 > Unofficial fan project, not affiliated with Ubisoft. Single player only.
 > No game graphics or data in this repo; the app reads them at runtime from your own installation.
+
+[![M8ven Score](https://m8ven.ai/badge/mcp/cad435-anno1800-mcp-z8qy2h?v=b27aeefc33e926a389d3d01934432969)](https://m8ven.ai/mcp/cad435-anno1800-mcp-z8qy2h?s=readme)
 
 ## Features
 
